@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>系统架构 · ELUIGA 艾露伊卡</title>
-  <meta name="description" content="艾露伊卡 V5.4 正式版：运行、思考、评价、行动与成长的关系图。">
+  <meta name="description" content="艾露伊卡 V5.4.2：24 项功能的验收状态，以及从互联网感知到行动与成长的路径。">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="map.css">
@@ -18,10 +18,11 @@
           <div class="eyebrow"><span>03</span> ARCHITECTURE</div>
           <h1 data-copy="heading">系统架构</h1>
         </div>
-        <div class="version">V5.4 <span data-copy="release">正式版</span> <time datetime="2026-12-30">2026.12.30</time></div>
+        <div class="version">V5.4.2 <span data-copy="release">24 项功能</span></div>
       </div>
       <div class="graph-tools">
         <div id="legend"></div>
+        <div class="path-key"><span data-copy="solid">已有路径</span><span data-copy="dashed">待连接或验证</span></div>
         <div class="map-controls">
           <button data-control="minus"><i data-lucide="minus"></i></button>
           <output id="zoom">100%</output>
@@ -46,11 +47,12 @@
   {
     "zh": {
       "heading": "系统架构",
-      "description": "艾露伊卡 V5.4 正式版：运行、思考、评价、行动与成长的关系图。",
+      "description": "艾露伊卡 V5.4.2：24 项功能的验收状态，以及从互联网感知到行动与成长的路径。",
       "status": [
-        "功能已接通",
-        "部分完成",
-        "未接通关键决策"
+        "已验收通过",
+        "部分验收",
+        "完成证据不足",
+        "外部来源、数据、状态或接口"
       ],
       "dashed": "待连接或验证",
       "tools": [
@@ -60,147 +62,187 @@
         "还原视图",
         "清除选择"
       ],
-      "release": "正式版",
+      "release": "24 项功能",
       "source": "代码位置",
       "links": "关联节点",
       "groups": [
-        "运行与感知",
-        "思考与回忆",
+        "运行与行动",
+        "互联网与感知",
+        "思考与记忆",
         "评价与目的",
-        "行动与结果",
-        "自我与成长"
+        "后果与成长"
       ],
       "nodes": [
         [
-          "V5.4 正式入口与存档",
-          "同一个体、六库快照、断点续接"
+          "启动与存档",
+          "由人启动或恢复同一个体。六个数据库一起保存快照，暂停后可以接着运行。"
         ],
         [
-          "浏览互联网",
-          "只有明确请求才翻页，不自动轮播"
+          "当前情境",
+          "恢复的上下文、页面位置和链接，导航成功后更新。"
         ],
         [
-          "网页正文",
-          "去除常见菜单并分段，保留出处和位置，送入 9B"
-        ],
-        [
-          "图片、声音与视频",
-          "说明、字幕和文字稿可送入 9B，尚未直接理解画面与声音"
-        ],
-        [
-          "正式个体 · Yi-1.5-9B",
-          "阅读、生成并逐词写回，NF4 ＋ v18，主干冻结"
-        ],
-        [
-          "静默活动与思考时机",
-          "脉冲网络接收 9B 内部信号，程序结合活动量安排机会"
-        ],
-        [
-          "联想与选择旧经历",
-          "综合当前活动、熟悉度、挂念，选出候选记忆"
-        ],
-        [
-          "让回忆影响思考",
-          "已能在整轮生成中带着旧经历，能否理解并运用仍待验"
-        ],
-        [
-          "记忆巩固与遗忘",
-          "已有保存、衰减和慢更新，能否长期保留重要经历待验"
-        ],
-        [
-          "个人评价的起点",
-          "新旧差异、熟悉度影响回忆排序，尚不能据此判断喜欢或厌恶"
-        ],
-        [
-          "持续关注与放下",
-          "挂念会影响下次回忆，可衰减，也可由 9B 明确撤回"
-        ],
-        [
-          "喜恶、兴趣与需要",
-          "已有倾向和需要的记录接口，还没接通由此产生的选择"
-        ],
-        [
-          "想法、立场与目标",
-          "助手从原话摘录，已登记 1 项目标"
-        ],
-        [
-          "自主投入或放下",
-          "目标尚未驱动实际资源取舍，资源记账有独立原型"
+          "9B参数模型",
+          "模型阅读文本、生成内容，并逐词写回。采用 NF4 + v18，权重冻结。"
         ],
         [
           "自发请求与委派",
-          "需由 9B 明确要求浏览或做事，本次核对时行动记录为零"
+          "可提出浏览或核查请求，也可只想、沉默、撤回。"
         ],
         [
           "核对行动授权",
-          "强助手翻译、复核请求，私下想法不自动执行"
+          "Helium 翻译和反向复核，本地核对原话、页面和目标。"
         ],
         [
-          "真实执行与回执",
-          "搜索、翻页、收藏等十类动作，将实际结果送回 9B"
+          "执行与回执",
+          "只分发获准的十类动作，并返回实际结果。"
         ],
         [
-          "后果回到自身",
-          "回执可更新重要性、关联挂念，不自动认定已经放下"
+          "公开互联网",
+          "实际来源包括新闻、论坛、博客、科技、视频、播客、图书和科普网站。"
         ],
         [
-          "后果改变下次选择",
-          "从上次实际得失到下次取舍，仍缺一条完整通路"
+          "后台目录与实时检索",
+          "23 个源只更新搜索目录，另查四种公开搜索服务。"
         ],
         [
-          "经历的来源",
-          "区分外界材料、自述与回执，保存可追溯的经历"
+          "搜索网页",
+          "只返回候选网页的标题、网址、出处和可用摘要。打开链接需要再次请求。"
         ],
         [
-          "世界模型的起点",
-          "有预测和核对结果的机制，尚未用来决定下次行动"
+          "上网 · 无轮播",
+          "搜索、打开、跟进链接，读下一段、回上一页，只执行获准的动作。"
+        ],
+        [
+          "网页正文",
+          "过滤菜单，提取正文并分段。保留可见链接，在末段附上公开评论。"
+        ],
+        [
+          "图片、声音与视频",
+          "首段可附简介、字幕、文字稿，没有直接看画面或听声音。"
+        ],
+        [
+          "记录与核查",
+          "列链接 · 收藏 · 查历史，核验计算 · 查事实。"
+        ],
+        [
+          "页面位置与执行回执",
+          "分开记录成功、失败、未知和未核实的结果。只有读到的部分才算经历。"
+        ],
+        [
+          "区分经历来源",
+          "读过的网页、工具回执、自身原话，分别保存，供今后调取。"
+        ],
+        [
+          "记忆巩固与遗忘",
+          "联想痕迹会影响后续活动。每条记忆的遗忘分数尚未参与排序。"
+        ],
+        [
+          "静默活动与思考时机",
+          "逐词信号进入脉冲网络，联想与调度影响下次生成。"
+        ],
+        [
+          "联想与选择旧经历",
+          "比较当前联想、熟悉度、挂念，读回次数也影响再选。"
+        ],
+        [
+          "让回忆影响思考",
+          "旧经历可参与整轮生成，是否理解其含义待验。"
+        ],
+        [
+          "个人评价的起点",
+          "比较新旧差异和熟悉度，改变哪些往事容易被选。"
+        ],
+        [
+          "持续关注与放下",
+          "相似经历可加强关注，时间衰减与主动撤回分开。"
+        ],
+        [
+          "喜恶、兴趣与需要",
+          "尚不能由在意程度判断喜恶，缺少稳定的趋近或回避。"
+        ],
+        [
+          "想法、立场与目标",
+          "只摘录 9B 自己的原话。记录想法不会代替它发出请求。"
+        ],
+        [
+          "自主投入或放下",
+          "缺少目标、机会与实际代价共同影响取舍的过程。"
+        ],
+        [
+          "对世界的预期",
+          "根据同类往事预测结果，执行前登记，事后核对。"
         ],
         [
           "自我认识",
-          "可记录做过什么、效果如何，预测与核对接口尚未用起来"
+          "对照预期和实际结果，能力记录尚未指导选择。"
+        ],
+        [
+          "后果回到自身",
+          "回执可更新重要性、关联挂念，不替它认定此事已经了结。"
+        ],
+        [
+          "改变下次选择",
+          "过去的得失会不会改变下一次取舍？尚待验证。"
         ],
         [
           "主动学习",
-          "发现什么还不懂，主动去了解，独立原型"
+          "发现不足后，能否主动找资料？这一步尚未接入自发选择。"
         ],
         [
           "长期成长",
-          "经历持续改变偏好和选择，独立原型"
+          "跨时间的经历，能否改变偏好和后来的决定？"
         ]
       ],
       "labels": [
-        "信号与调制",
-        "门打开后",
-        "带回本轮生成",
-        "经历与自述",
-        "形成偏好",
-        "形成需要",
-        "动机",
-        "投入或放下",
-        "放行",
-        "回执被读到",
-        "影响取舍",
-        "对照表现",
+        "逐条建档",
+        "快慢联想",
+        "联想线索",
+        "选中旧事",
+        "好恶",
+        "需要",
+        "形成目的",
+        "取舍",
+        "预期",
+        "改变行为",
         "发现不足",
-        "跨经历积累",
-        "原话",
-        "重要性",
+        "学习",
+        "积累",
+        "经历与原话",
+        "候选经历",
+        "熟悉度",
         "加权",
-        "提出请求时",
-        "正文",
-        "已有文字",
-        "已读回执留作经历"
-      ]
+        "摘录原话",
+        "读完回执",
+        "改变重要性",
+        "核对结果",
+        "逐词活动与反馈",
+        "确认页面",
+        "浏览请求",
+        "记录或核查",
+        "仅搜索",
+        "回执原文",
+        "参与本轮生成",
+        "比较新旧",
+        "相似经历",
+        "获准的请求",
+        "影响委派",
+        "改变偏好",
+        "再遇同类机会"
+      ],
+      "excluded": "不计完成度",
+      "solid": "已有路径"
     },
     "en": {
       "heading": "System architecture",
-      "description": "ELUIGA V5.4: perception, thought, evaluation, action and growth.",
+      "description": "ELUIGA V5.4.2: review status for 24 functions, from web access to action and growth.",
       "status": [
-        "Connected",
-        "Partial",
-        "Decision link missing"
+        "Passed",
+        "Partly verified",
+        "Insufficient evidence",
+        "Sources, data, states or interfaces"
       ],
-      "dashed": "To connect or verify",
+      "dashed": "Pending link or evidence",
       "tools": [
         "Zoom out",
         "Zoom in",
@@ -208,145 +250,185 @@
         "Reset view",
         "Clear selection"
       ],
-      "release": "Release",
+      "release": "24 functions",
       "source": "Source",
       "links": "Connections",
       "groups": [
-        "Runtime & senses",
+        "Runtime & action",
+        "Web & perception",
         "Thought & memory",
         "Values & goals",
-        "Actions & results",
-        "Self & growth"
+        "Outcomes & growth"
       ],
       "nodes": [
         [
-          "Runtime & snapshots",
-          "One continuous individual, snapshots of six databases and checkpoint recovery."
+          "Start and save",
+          "A person starts or resumes the same individual. Snapshots of six databases allow it to pause and resume."
         ],
         [
-          "Web browsing",
-          "Pages turn only on explicit request. No automatic rotation."
+          "Current context",
+          "Restores the context, page position and links. Successful navigation updates this state."
         ],
         [
-          "Article text",
-          "Menus are removed and paragraphs sent to 9B with their source and location."
+          "9B parameter model",
+          "Reads, generates and writes back one token at a time. NF4 + v18, with frozen weights."
         ],
         [
-          "Images, sound & video",
-          "Captions and transcripts reach 9B. Images and sound are not perceived directly."
+          "Requests and delegation",
+          "It may ask to browse or verify something, keep a thought private, remain silent or withdraw a request."
         ],
         [
-          "Yi-1.5-9B",
-          "Reads, generates and writes back token by token. NF4 + v18, frozen backbone."
+          "Action approval",
+          "Helium translates and cross-checks the request. Local checks cover the original words, page and target."
         ],
         [
-          "Timing of thought",
-          "A spiking network receives internal signals from 9B. The program uses its activity to schedule opportunities."
+          "Execution and results",
+          "Only authorized actions from the ten supported types are dispatched. Actual results are returned."
         ],
         [
-          "Memory selection",
-          "Activity, familiarity and ongoing concerns determine candidate memories."
+          "Public web",
+          "Sources include news, forums, blogs, technology, videos, podcasts, books and science."
         ],
         [
-          "Memory in thought",
-          "Recalled experiences accompany generation. Whether they are understood and used remains open."
+          "Index and live search",
+          "23 sources update only the index. Live queries also use four public search services."
         ],
         [
-          "Retention & forgetting",
-          "Storage, decay and slow updates exist. Lasting retention of significant experiences needs testing."
+          "Search results",
+          "Candidates include titles, URLs, sources and available summaries. Opening a link requires another request."
         ],
         [
-          "Personal appraisal",
-          "Differences and familiarity affect retrieval order. This does not yet identify likes or dislikes."
+          "On-demand browsing",
+          "Only approved searches, page opens, links, next passages and back navigation run. No automatic rotation."
         ],
         [
-          "Ongoing concerns",
-          "A concern affects the next recall. It can fade or be withdrawn explicitly by 9B."
+          "Page text",
+          "Menus are filtered and text is split into sections. Visible links and public comments at the end are retained."
         ],
         [
-          "Interests & needs",
-          "Tendencies and needs can be recorded. They do not yet drive choices."
+          "Images, sound and video",
+          "The first section may include descriptions, captions and transcripts. Images and sounds are not perceived directly."
         ],
         [
-          "Ideas & goals",
-          "An assistant extracts statements from the original words. One goal has been recorded."
+          "Records and checks",
+          "List links, bookmark pages, view history, verify calculations and check facts."
         ],
         [
-          "Commit or let go",
-          "Goals do not yet govern resource choices. The ledger is a separate prototype."
-        ],
-        [
-          "Requests & delegation",
-          "9B must explicitly request browsing or action. No actions were logged at review time."
-        ],
-        [
-          "Authorization",
-          "An assistant interprets and reviews the request. Private thoughts are not executed automatically."
-        ],
-        [
-          "Tools & receipts",
-          "Ten actions, including search, page turns and bookmarks, return real results to 9B."
-        ],
-        [
-          "Feedback to self",
-          "Receipts can update importance and link to concerns, without presuming closure."
-        ],
-        [
-          "Subsequent choices",
-          "The link from actual gains or losses to the next choice is incomplete."
+          "Position and receipts",
+          "Success, failure, unknown and unverified outcomes stay distinct. Only what is read becomes experience."
         ],
         [
           "Experience sources",
-          "External material, self-reports and receipts are distinct and traceable."
+          "Pages read, tool results and its own words are stored separately for later recall."
         ],
         [
-          "World model",
-          "Predictions and result checks exist but do not determine the next action."
+          "Retention and forgetting",
+          "Associative traces affect later activity. Individual forgetting scores are not used in ranking."
+        ],
+        [
+          "Timing of thought",
+          "Token signals enter the spiking network. Associations and scheduling affect the next generation."
+        ],
+        [
+          "Memory selection",
+          "Selection considers associations, familiarity, lingering concerns and previous recalls."
+        ],
+        [
+          "Recall during thought",
+          "Old experiences can inform a full generation. Understanding their meaning remains unverified."
+        ],
+        [
+          "Personal appraisal",
+          "Differences and familiarity affect which past experiences are more likely to return."
+        ],
+        [
+          "Holding on and letting go",
+          "Similar experiences can reinforce concern. Fading with time differs from explicit withdrawal."
+        ],
+        [
+          "Preferences and needs",
+          "Attention alone cannot reveal likes or dislikes. Stable approach or avoidance is still missing."
+        ],
+        [
+          "Thoughts and goals",
+          "Only the model's own words are quoted. Recording a goal does not issue an order."
+        ],
+        [
+          "Commit or let go",
+          "Goals, opportunities and real costs have yet to jointly guide a decision."
+        ],
+        [
+          "World predictions",
+          "Outcomes are predicted from similar past events, recorded before action and checked afterward."
         ],
         [
           "Self-knowledge",
-          "Actions and effects can be recorded. Prediction and comparison interfaces are unused."
+          "Predictions are compared with results. Capability records do not yet guide choices."
+        ],
+        [
+          "Personal impact",
+          "A receipt can change importance and link concerns without declaring the matter settled."
+        ],
+        [
+          "Future decisions",
+          "Do past gains and losses change the next choice? Evidence is still needed."
         ],
         [
           "Active learning",
-          "Identifying knowledge gaps and seeking answers is a separate prototype."
+          "Can a gap in knowledge prompt a search? This is not yet tied to independent choices."
         ],
         [
           "Long-term growth",
-          "Lasting changes to preferences and choices remain a separate prototype."
+          "Can experiences over time change preferences and later decisions?"
         ]
       ],
       "labels": [
-        "Signals and modulation",
-        "When the gate opens",
-        "Into this generation",
-        "Experience and self-report",
-        "Form a preference",
-        "Form a need",
-        "Motivation",
-        "Commit or let go",
-        "Approved",
-        "Receipt read",
-        "Change a choice",
-        "Compare performance",
-        "Identify gaps",
-        "Across experiences",
-        "Original words",
-        "Importance",
-        "Weighting",
-        "On request",
-        "Article text",
-        "Existing text",
-        "Store the read receipt"
-      ]
+        "File separately",
+        "Fast and slow associations",
+        "Associative cues",
+        "Selected memory",
+        "Likes and dislikes",
+        "Needs",
+        "Form a goal",
+        "Trade-off",
+        "Prediction",
+        "Change behaviour",
+        "Notice gaps",
+        "Learn",
+        "Accumulate",
+        "Experience and own words",
+        "Candidates",
+        "Familiarity",
+        "Weight",
+        "Quote",
+        "Read result",
+        "Change importance",
+        "Check results",
+        "Token signals and feedback",
+        "Confirm page",
+        "Browse",
+        "Record or verify",
+        "Search only",
+        "Original result",
+        "Inform generation",
+        "Compare old and new",
+        "Similar events",
+        "Approved request",
+        "Influence delegation",
+        "Change preferences",
+        "Similar opportunity"
+      ],
+      "excluded": "Not counted",
+      "solid": "Existing path"
     },
     "ja": {
       "heading": "システム構成",
-      "description": "ELUIGA V5.4 の知覚、思考、評価、行動、成長の関係図。",
+      "description": "ELUIGA V5.4.2：ウェブの知覚から行動と成長まで、24 機能の検証状況。",
       "status": [
-        "接続済み",
-        "一部実装",
-        "判断に未接続"
+        "検証済み",
+        "一部検証済み",
+        "完了の根拠不足",
+        "外部情報源・データ・状態・インターフェース"
       ],
       "dashed": "接続・検証待ち",
       "tools": [
@@ -356,147 +438,187 @@
         "表示を戻す",
         "選択を解除"
       ],
-      "release": "正式版",
+      "release": "24 機能",
       "source": "ソース",
       "links": "関連項目",
       "groups": [
-        "稼働と知覚",
+        "実行と行動",
+        "ネットと知覚",
         "思考と記憶",
         "評価と目的",
-        "行動と結果",
-        "自己と成長"
+        "結果と成長"
       ],
       "nodes": [
         [
           "起動と保存",
-          "同じ個体を継続。6つのデータベースを保存し、中断地点から再開します。"
+          "人が同じ個体を起動・再開します。6 つのデータベースをまとめて保存し、中断地点から再開できます。"
         ],
         [
-          "ウェブ閲覧",
-          "明示的な依頼でのみページを移動し、自動巡回はしません。"
+          "現在の状況",
+          "文脈、ページ内の位置、リンクを復元し、移動に成功すると更新します。"
         ],
         [
-          "ページ本文",
-          "メニューを除き、段落に出典と位置を添えて9Bに渡します。"
+          "90億パラメータモデル",
+          "読み取り、生成し、トークンごとに書き戻します。NF4 + v18 で重みは固定です。"
+        ],
+        [
+          "自発的な依頼と委任",
+          "閲覧や確認を依頼することも、考えるだけにとどめることも、沈黙や撤回を選ぶこともできます。"
+        ],
+        [
+          "実行許可の確認",
+          "Helium が依頼を翻訳し、逆方向からも確認します。元の発言、ページ、対象をローカルで照合します。"
+        ],
+        [
+          "実行と結果の通知",
+          "10 種類の操作のうち許可されたものだけを実行し、結果を返します。"
+        ],
+        [
+          "公開ウェブ",
+          "ニュース、掲示板、ブログ、技術、動画、ポッドキャスト、図書、科学のサイトが情報源です。"
+        ],
+        [
+          "索引とリアルタイム検索",
+          "23 の情報源は索引の更新だけに使い、別に 4 つの公開検索サービスを利用します。"
+        ],
+        [
+          "検索候補",
+          "タイトル、URL、出典、取得可能な要約だけを返します。リンクを開くには再度依頼が必要です。"
+        ],
+        [
+          "依頼に応じた閲覧",
+          "許可された検索、ページやリンクの表示、次の段落への移動、前のページへの移動のみ行います。自動巡回はしません。"
+        ],
+        [
+          "ウェブ本文",
+          "メニューを除いて本文を分割し、見えるリンクと末尾の公開コメントを残します。"
         ],
         [
           "画像・音声・動画",
-          "説明や字幕、書き起こしを9Bに渡せます。映像と音声の直接理解は未実装です。"
+          "冒頭に説明、字幕、書き起こしを添えられます。映像と音声は直接知覚できません。"
         ],
         [
-          "Yi-1.5-9B",
-          "読み取り、生成し、トークンごとに書き戻します。NF4＋v18、基盤の重みは固定。"
+          "記録と確認",
+          "リンクの一覧、ブックマーク、履歴の閲覧、計算や事実の確認を行います。"
         ],
         [
-          "思考のタイミング",
-          "スパイク網が9Bの内部信号を受け、プログラムが活動量に応じて機会を設けます。"
+          "ページ位置と実行結果",
+          "成功、失敗、不明、未確認を区別します。実際に読んだ部分だけが経験になります。"
         ],
         [
-          "経験の選択",
-          "現在の活動、なじみ深さ、気がかりを基に記憶の候補を選びます。"
+          "経験の出どころ",
+          "読んだページ、ツールの結果、自分の発言を分けて保存し、後で取り出せます。"
         ],
         [
-          "記憶と思考",
-          "生成中に過去の経験を保持できます。理解と活用は検証中です。"
+          "記憶の定着と忘却",
+          "連想の痕跡は後の活動に影響します。個別の忘却スコアは順位付けに未使用です。"
         ],
         [
-          "定着と忘却",
-          "保存、減衰、緩やかな更新に対応。重要な経験を長く保てるかは未検証です。"
+          "静かな活動と思考の時機",
+          "各トークンの信号がスパイキング網に入り、連想とスケジュールが次の生成に影響します。"
         ],
         [
-          "個人的な評価",
-          "以前との差やなじみ深さが想起の順序に影響します。好き嫌いはまだ判断できません。"
+          "連想と経験の選択",
+          "連想、なじみ、気がかりを比較し、過去の想起回数も選択に反映します。"
         ],
         [
-          "気がかりと手放し",
-          "次の想起に影響し、次第に薄れたり、9Bが明示的に取り消したりできます。"
+          "思考中の想起",
+          "過去の経験は生成全体に関われます。意味の理解は未検証です。"
         ],
         [
-          "関心と欲求",
-          "傾向と欲求の記録は可能ですが、選択には未接続です。"
+          "個人的な評価の起点",
+          "新旧の違いやなじみの程度が、どの経験を思い出しやすいかに影響します。"
         ],
         [
-          "考えと目標",
-          "アシスタントが発言から抜き出し、目標を1件登録しました。"
+          "気がかりと手放すこと",
+          "似た経験が関心を強めることがあります。時間による減衰と明示的な撤回は区別します。"
         ],
         [
-          "投入と断念",
-          "目標はまだ資源配分を左右しません。資源の台帳は独立した試作です。"
+          "好き嫌い・関心・欲求",
+          "関心だけでは好き嫌いは判断できません。安定して近づく、避けるといった傾向は未確認です。"
         ],
         [
-          "依頼と委任",
-          "9Bによる明示的な閲覧・行動の依頼が必要です。確認時の行動記録は0件です。"
+          "考え・立場・目標",
+          "モデル自身の発言のみを抜き出します。記録が代理で依頼を出すことはありません。"
         ],
         [
-          "権限の確認",
-          "アシスタントが依頼を解釈、再確認します。私的な思考は自動実行しません。"
+          "力を注ぐか手放すか",
+          "目標、機会、実際の負担を合わせて選択する仕組みが不足しています。"
         ],
         [
-          "実行と応答",
-          "検索、ページ移動、保存など10種類の操作結果を9Bに返します。"
-        ],
-        [
-          "結果の反映",
-          "応答は重要度を更新し、気がかりに結びつきます。解決済みとは見なしません。"
-        ],
-        [
-          "次の選択",
-          "実際に得たものや失ったものから次の選択への経路は未完成です。"
-        ],
-        [
-          "経験の出所",
-          "外部資料、自己申告、応答を区別し、出典を追える形で保存します。"
-        ],
-        [
-          "世界モデルの端緒",
-          "予測と結果の照合は可能ですが、次の行動の決定には未使用です。"
+          "世界への予測",
+          "似た経験から結果を予測し、実行前に記録して事後に照合します。"
         ],
         [
           "自己認識",
-          "行動と効果を記録できます。予測と照合の機能は未使用です。"
+          "予測と結果を照合します。能力の記録はまだ選択に反映されません。"
+        ],
+        [
+          "結果が自分に及ぼす影響",
+          "結果によって重要度や気がかりとの関連が変わります。解決したとは決めつけません。"
+        ],
+        [
+          "次の選択への影響",
+          "過去の損得で次の選択が変わるかは検証が必要です。"
         ],
         [
           "自発的な学習",
-          "わからないことに気づき、自ら調べる機能は独立した試作です。"
+          "知識の不足に気づいて情報を探せるか。自発的な選択とは未接続です。"
         ],
         [
           "長期的な成長",
-          "経験によって好みや選択が変わる仕組みは独立した試作です。"
+          "経験の積み重ねが好みやその後の判断を変えるでしょうか。"
         ]
       ],
       "labels": [
-        "信号と調整",
-        "ゲートが開くと",
-        "今回の生成へ",
-        "経験と自己申告",
-        "好みの形成",
-        "欲求の形成",
-        "動機",
-        "投入か断念か",
-        "許可",
-        "応答を読んだ後",
-        "選択への影響",
-        "結果と照合",
+        "個別に保存",
+        "速い連想と遅い連想",
+        "連想の手がかり",
+        "選んだ経験",
+        "好き嫌い",
+        "欲求",
+        "目的の形成",
+        "選択",
+        "予測",
+        "行動の変化",
         "不足に気づく",
-        "経験の蓄積",
-        "元の発言",
-        "重要度",
+        "学習",
+        "蓄積",
+        "経験と発言",
+        "経験の候補",
+        "なじみ",
         "重み付け",
-        "依頼時",
-        "本文",
-        "既存のテキスト",
-        "読んだ応答を保存"
-      ]
+        "発言の抜粋",
+        "結果の読了",
+        "重要度の更新",
+        "結果の照合",
+        "トークンごとの活動と応答",
+        "ページの確認",
+        "閲覧依頼",
+        "記録・確認",
+        "検索のみ",
+        "結果の原文",
+        "今回の生成に反映",
+        "新旧の比較",
+        "似た経験",
+        "許可された依頼",
+        "委任に影響",
+        "好みの変化",
+        "似た機会との再会"
+      ],
+      "excluded": "集計対象外",
+      "solid": "既存の経路"
     },
     "ko": {
       "heading": "시스템 구조",
-      "description": "ELUIGA V5.4의 지각, 생각, 평가, 행동과 성장의 관계.",
+      "description": "ELUIGA V5.4.2: 인터넷 감지부터 행동과 성장까지 24개 기능의 검증 현황.",
       "status": [
-        "연결됨",
-        "부분 구현",
-        "결정에 미연결"
+        "검증 통과",
+        "일부 검증",
+        "완료 근거 부족",
+        "외부 출처·데이터·상태·인터페이스"
       ],
-      "dashed": "연결 또는 검증 필요",
+      "dashed": "연결 또는 검증 대기",
       "tools": [
         "축소",
         "확대",
@@ -504,147 +626,187 @@
         "보기 초기화",
         "선택 해제"
       ],
-      "release": "정식판",
+      "release": "기능 24개",
       "source": "소스 코드",
       "links": "연결 항목",
       "groups": [
-        "실행과 지각",
-        "사고와 회상",
+        "실행과 행동",
+        "인터넷과 지각",
+        "사고와 기억",
         "평가와 목적",
-        "행동과 결과",
-        "자아와 성장"
+        "결과와 성장"
       ],
       "nodes": [
         [
           "시작과 저장",
-          "같은 개체를 유지하고 데이터베이스 6개를 저장해 중단된 지점부터 이어 갑니다."
+          "사람이 같은 개체를 시작하거나 복원합니다. 데이터베이스 6개를 함께 저장하고 일시 정지한 지점부터 이어갑니다."
         ],
         [
-          "인터넷 탐색",
-          "명시적인 요청으로만 페이지를 이동하며 자동 순환은 없습니다."
+          "현재 상황",
+          "맥락과 페이지 위치, 링크를 복원하고 이동에 성공하면 갱신합니다."
         ],
         [
-          "웹페이지 본문",
-          "메뉴를 걸러 내고 단락별로 출처와 위치를 붙여 9B에 전달합니다."
+          "90억 매개변수 모델",
+          "텍스트를 읽고 생성하며 토큰마다 기록합니다. NF4 + v18을 사용하고 가중치는 고정합니다."
         ],
         [
-          "이미지·소리·영상",
-          "설명과 자막, 녹취는 전달하지만 영상과 소리를 직접 이해하지는 못합니다."
-        ],
-        [
-          "Yi-1.5-9B",
-          "읽고 생성하며 토큰마다 기록합니다. NF4 + v18을 쓰며 기반 모델은 고정합니다."
-        ],
-        [
-          "사고의 시점",
-          "스파이킹 신경망이 9B의 내부 신호를 받고 프로그램이 활동량을 반영해 기회를 정합니다."
-        ],
-        [
-          "지난 경험 선택",
-          "현재 활동, 익숙함과 마음에 걸리는 일을 고려해 기억 후보를 고릅니다."
-        ],
-        [
-          "기억과 사고",
-          "생성 과정 내내 지난 경험을 유지할 수 있습니다. 이해하고 활용하는지는 더 살펴야 합니다."
-        ],
-        [
-          "기억 정착과 망각",
-          "저장, 감쇠와 느린 갱신이 가능합니다. 중요한 일을 오래 기억하는지는 미검증입니다."
-        ],
-        [
-          "개인적 평가",
-          "차이와 익숙함이 회상 순위에 영향을 줍니다. 아직 호불호를 판단할 수 없습니다."
-        ],
-        [
-          "관심과 내려놓기",
-          "마음에 걸리는 일은 다음 회상에 영향을 주며 점차 약해지거나 9B가 직접 철회할 수 있습니다."
-        ],
-        [
-          "관심과 욕구",
-          "성향과 욕구를 기록하지만 아직 선택으로 이어지지 않습니다."
-        ],
-        [
-          "생각과 목표",
-          "도우미가 실제 발언에서 추출했습니다. 목표 한 건이 등록되었습니다."
-        ],
-        [
-          "투자와 포기",
-          "목표가 자원 배분을 결정하지는 못합니다. 자원 장부는 독립 시제품입니다."
-        ],
-        [
-          "요청과 위임",
-          "9B가 탐색이나 행동을 명시적으로 요청해야 합니다. 확인 당시 행동 기록은 0건입니다."
+          "자발적 요청과 위임",
+          "열람이나 확인을 요청할 수도 있고, 생각만 하거나 침묵하거나 요청을 거둘 수도 있습니다."
         ],
         [
           "행동 권한 확인",
-          "도우미가 요청을 해석하고 검토합니다. 사적인 생각은 자동으로 실행하지 않습니다."
+          "Helium이 요청을 번역하고 역으로 검토합니다. 로컬에서 원문, 페이지, 대상을 대조합니다."
         ],
         [
-          "실행과 응답",
-          "검색, 페이지 이동, 즐겨찾기 등 열 가지 행동의 실제 결과를 9B에 돌려줍니다."
+          "실행과 결과 전달",
+          "열 가지 동작 중 승인된 것만 실행하고 실제 결과를 돌려줍니다."
         ],
         [
-          "결과의 반영",
-          "응답은 중요도를 갱신하고 관심사와 연결할 수 있지만 끝난 일로 단정하지 않습니다."
+          "공개 인터넷",
+          "뉴스, 포럼, 블로그, 기술, 영상, 팟캐스트, 도서, 과학 사이트가 출처입니다."
         ],
         [
-          "다음 선택",
-          "실제 손익이 다음 선택에 영향을 주는 경로는 아직 완성되지 않았습니다."
+          "색인과 실시간 검색",
+          "출처 23개는 검색 색인만 갱신합니다. 공개 검색 서비스 네 곳도 별도로 조회합니다."
+        ],
+        [
+          "검색 후보",
+          "제목, 주소, 출처, 가능한 요약을 돌려줍니다. 링크를 열려면 다시 요청해야 합니다."
+        ],
+        [
+          "요청에 따른 탐색",
+          "승인된 검색, 열기, 링크 이동, 다음 단락 읽기와 뒤로 가기만 수행하며 자동 순환은 없습니다."
+        ],
+        [
+          "웹 본문",
+          "메뉴를 거르고 본문을 나눕니다. 보이는 링크와 끝부분의 공개 댓글을 남깁니다."
+        ],
+        [
+          "이미지·소리·영상",
+          "첫 단락에 소개, 자막, 녹취록을 붙일 수 있습니다. 영상이나 소리를 직접 지각하지 않습니다."
+        ],
+        [
+          "기록과 확인",
+          "링크 목록, 즐겨찾기, 기록 조회, 계산 검증, 사실 확인을 지원합니다."
+        ],
+        [
+          "페이지 위치와 실행 결과",
+          "성공, 실패, 알 수 없음, 미확인을 구분합니다. 실제로 읽은 부분만 경험이 됩니다."
         ],
         [
           "경험의 출처",
-          "외부 자료, 자기 진술과 응답을 구분하고 출처를 추적할 수 있게 저장합니다."
+          "읽은 페이지, 도구 결과, 자신의 발언을 구분해 저장하고 나중에 불러옵니다."
         ],
         [
-          "세계 모델의 시작",
-          "예측과 결과 확인 기능은 있지만 다음 행동을 정하는 데 쓰지 않습니다."
+          "기억 강화와 망각",
+          "연상의 흔적이 후속 활동에 영향을 줍니다. 개별 망각 점수는 순위에 반영되지 않습니다."
+        ],
+        [
+          "내부 활동과 사고 시점",
+          "토큰별 신호가 스파이킹 신경망에 들어가며 연상과 일정 조정이 다음 생성에 영향을 미칩니다."
+        ],
+        [
+          "연상과 경험 선택",
+          "현재 연상, 익숙함, 마음에 걸리는 일과 이전 회상 횟수를 반영합니다."
+        ],
+        [
+          "생각에 미치는 기억",
+          "예전 경험이 생성 전반에 관여합니다. 의미를 이해했는지는 검증이 필요합니다."
+        ],
+        [
+          "개인 평가의 시작",
+          "새 경험과 옛 경험의 차이 및 익숙함이 어떤 기억을 더 쉽게 불러올지 바꿉니다."
+        ],
+        [
+          "관심 유지와 내려놓기",
+          "비슷한 경험은 관심을 강화합니다. 시간에 따른 감소와 직접 철회를 구분합니다."
+        ],
+        [
+          "호불호·관심·필요",
+          "관심만으로 호불호를 알 수 없습니다. 꾸준히 다가가거나 피하는 경향이 부족합니다."
+        ],
+        [
+          "생각·입장·목표",
+          "모델 자신의 발언만 발췌합니다. 기록이 대신 요청을 내지는 않습니다."
+        ],
+        [
+          "투자와 포기",
+          "목표, 기회, 실제 비용이 함께 선택을 이끄는 과정이 아직 부족합니다."
+        ],
+        [
+          "세상에 대한 예측",
+          "비슷한 경험에서 결과를 예측하고 실행 전에 기록한 뒤 결과와 대조합니다."
         ],
         [
           "자기 인식",
-          "행동과 효과를 기록합니다. 예측과 대조 기능은 아직 사용하지 않습니다."
+          "기대와 실제 결과를 비교합니다. 능력 기록은 아직 선택을 이끌지 않습니다."
         ],
         [
-          "능동적 학습",
-          "모르는 점을 찾아 스스로 알아보는 독립 시제품입니다."
+          "결과의 영향",
+          "결과는 중요도와 관심의 연결을 바꿀 수 있습니다. 일이 끝났다고 대신 판단하지 않습니다."
         ],
         [
-          "장기적 성장",
-          "경험이 선호와 선택을 계속 바꾸는 기능은 독립 시제품입니다."
+          "다음 선택의 변화",
+          "과거의 득실이 다음 선택을 바꾸는지는 검증이 필요합니다."
+        ],
+        [
+          "능동 학습",
+          "부족한 점을 스스로 알아채고 찾아볼 수 있을까요? 자발적 선택과 연결되지 않았습니다."
+        ],
+        [
+          "장기 성장",
+          "시간에 걸쳐 쌓인 경험이 선호와 이후 결정을 바꿀까요?"
         ]
       ],
       "labels": [
-        "신호와 조절",
-        "열린 뒤",
-        "이번 생성에 반영",
-        "경험과 자기 진술",
-        "선호 형성",
-        "욕구 형성",
-        "동기",
-        "투자 또는 포기",
-        "허가",
-        "응답을 읽은 뒤",
-        "선택에 영향",
-        "결과 대조",
+        "개별 기록",
+        "빠른 연상과 느린 연상",
+        "연상 단서",
+        "선택한 기억",
+        "호불호",
+        "필요",
+        "목적 형성",
+        "선택",
+        "예측",
+        "행동 변화",
         "부족한 점 발견",
-        "경험 축적",
-        "실제 발언",
-        "중요도",
+        "학습",
+        "축적",
+        "경험과 발언",
+        "경험 후보",
+        "익숙함",
         "가중치",
-        "요청 시",
-        "본문",
-        "기존 텍스트",
-        "읽은 응답을 경험으로 저장"
-      ]
+        "원문 발췌",
+        "결과 읽기",
+        "중요도 변경",
+        "결과 대조",
+        "토큰별 활동과 피드백",
+        "페이지 확인",
+        "탐색 요청",
+        "기록 또는 확인",
+        "검색만",
+        "결과 원문",
+        "이번 생성에 반영",
+        "새 경험과 이전 경험 비교",
+        "비슷한 경험",
+        "승인된 요청",
+        "위임에 영향",
+        "선호 변화",
+        "비슷한 기회"
+      ],
+      "excluded": "집계 제외",
+      "solid": "기존 경로"
     },
     "et": {
       "heading": "Süsteemi ülesehitus",
-      "description": "ELUIGA V5.4: taju, mõtlemine, hinnangud, teod ja areng.",
+      "description": "ELUIGA V5.4.2: 24 funktsiooni kontrolli tulemused veebitajust tegutsemise ja arenguni.",
       "status": [
-        "Ühendatud",
-        "Osaline",
-        "Otsusega sidumata"
+        "Kontrollitud",
+        "Osaliselt kontrollitud",
+        "Tõendeid napib",
+        "Välisallikad, andmed, olekud või liidesed"
       ],
-      "dashed": "Ühendus või kontroll ootel",
+      "dashed": "Ühendus või tõend puudu",
       "tools": [
         "Vähenda",
         "Suurenda",
@@ -652,137 +814,176 @@
         "Taasta vaade",
         "Tühista valik"
       ],
-      "release": "Väljalase",
+      "release": "24 funktsiooni",
       "source": "Lähtekood",
       "links": "Seosed",
       "groups": [
-        "Töö ja taju",
+        "Käivitus ja tegevus",
+        "Veeb ja taju",
         "Mõte ja mälu",
         "Hinnang ja siht",
-        "Teod ja tulemused",
-        "Mina ja areng"
+        "Tagajärg ja areng"
       ],
       "nodes": [
         [
           "Käivitus ja salvestus",
-          "Sama olend jätkab kuue andmebaasi hetktõmmiste põhjal pooleli jäänud kohast."
+          "Inimene käivitab või taastab sama isendi. Kuue andmebaasi hetktõmmis võimaldab peatada ja jätkata."
         ],
         [
-          "Veebisirvimine",
-          "Leht vahetub vaid selge palve korral. Automaatset lehitsemist ei ole."
+          "Praegune olukord",
+          "Taastatakse kontekst, asukoht lehel ja lingid. Edukas liikumine uuendab neid."
         ],
         [
-          "Lehe põhitekst",
-          "Menüüd eemaldatakse ning lõigud saadetakse koos allika ja asukohaga mudelile 9B."
+          "9 miljardi parameetriga mudel",
+          "Loeb, genereerib ja kirjutab iga tekstiosa tagasi. NF4 + v18, kaalud on külmutatud."
         ],
         [
-          "Pilt, heli ja video",
-          "Kirjeldused, subtiitrid ja transkriptsioonid jõuavad mudelini. Pilti ja heli otse veel ei tajuta."
-        ],
-        [
-          "Yi-1.5-9B",
-          "Loeb, loob teksti ja kirjutab iga tokeni tagasi. NF4 ja v18, alusmudeli kaalud on külmutatud."
-        ],
-        [
-          "Mõtlemise ajastus",
-          "Impulssneuronvõrk võtab vastu 9B signaale. Programm arvestab mõtlemisvõimaluste ajastamisel aktiivsusega."
-        ],
-        [
-          "Kogemuste valik",
-          "Mälukirjete valikut mõjutavad aktiivsus, tuttavlikkus ja pooleli olevad asjad."
-        ],
-        [
-          "Mälu mõju mõttele",
-          "Meenutused püsivad teksti loomisel kaasas. Nende mõistmine ja kasutamine vajab veel kontrolli."
-        ],
-        [
-          "Mälu ja unustamine",
-          "Toimivad talletamine, hääbumine ja aeglane uuendamine. Oluliste kogemuste püsimist tuleb kontrollida."
-        ],
-        [
-          "Isiklik hinnang",
-          "Erinevused ja tuttavlikkus mõjutavad meenutamise järjekorda. See ei tõenda veel poolehoidu ega vastumeelsust."
-        ],
-        [
-          "Püsiv tähelepanu",
-          "Pooleli jäänud küsimus mõjutab järgmist meenutust. Mõju võib hääbuda või 9B saab sellest sõnaselgelt loobuda."
-        ],
-        [
-          "Huvid ja vajadused",
-          "Kalduvusi ja vajadusi saab kirja panna, kuid valikuid need veel ei juhi."
-        ],
-        [
-          "Ideed ja sihid",
-          "Abiline teeb väljavõtteid algsetest ütlustest. Registreeritud on üks eesmärk."
-        ],
-        [
-          "Panus ja loobumine",
-          "Eesmärk ei juhi veel ressursside jaotust. Arvestus on eraldi prototüüp."
-        ],
-        [
-          "Abipalved",
-          "9B peab sirvimist või tegevust ise selgelt taotlema. Kontrolli ajal ei olnud tegevuskirjeid."
+          "Palved ja ülesanded",
+          "Võib paluda lehte avada või midagi kontrollida, jääda mõttesse, vaikida või palve tagasi võtta."
         ],
         [
           "Loa kontroll",
-          "Abiline tõlgib ja kontrollib palvet. Isiklikke mõtteid ei täideta automaatselt."
+          "Helium tõlgib ja kontrollib taotlust vastassuunas. Kohapeal võrreldakse algset teksti, lehte ja sihtkohta."
         ],
         [
-          "Teod ja vastused",
-          "Kümne tegevuse, sh otsingu, lehevahetuse ja salvestamise tegelikud tulemused jõuavad mudelini."
+          "Täitmine ja vastus",
+          "Kümnest toimingust käivitatakse vaid lubatud toimingud. Tegelik tulemus saadetakse tagasi."
         ],
         [
-          "Tagasiside",
-          "Vastus võib muuta tähtsust ja seostuda pooleli oleva küsimusega, mida ei loeta automaatselt lahendatuks."
+          "Avalik veeb",
+          "Allikad on uudised, foorumid, ajaveebid, tehnoloogia, videod, taskuhäälingud, raamatud ja teadus."
+        ],
+        [
+          "Indeks ja reaalajaotsing",
+          "23 allikat uuendavad ainult indeksit. Lisaks tehakse päringuid nelja avalikku otsinguteenusesse."
+        ],
+        [
+          "Otsingutulemused",
+          "Tagastatakse pealkirjad, aadressid, allikad ja saadaolevad kokkuvõtted. Lingi avamiseks tuleb uuesti küsida."
+        ],
+        [
+          "Veeb päringu alusel",
+          "Otsing, avamine, lingi järgimine, järgmine lõik ja tagasiminek vajavad luba. Lehed ei vahetu ise."
+        ],
+        [
+          "Lehe põhitekst",
+          "Menüüd eemaldatakse ja tekst jaotatakse lõikudeks. Alles jäävad nähtavad lingid ja avalikud kommentaarid lõpus."
+        ],
+        [
+          "Pilt, heli ja video",
+          "Alguses võib olla kirjeldus, subtiitrid või transkriptsioon. Otsene nägemine ja kuulmine puudub."
+        ],
+        [
+          "Kirjed ja kontroll",
+          "Lingid, järjehoidjad, ajalugu, arvutuste ja faktide kontroll."
+        ],
+        [
+          "Asukoht ja tulemus",
+          "Edu, nurjumine, teadmata ja kontrollimata tulemus hoitakse lahus. Kogemuseks saab ainult loetu."
+        ],
+        [
+          "Kogemuse päritolu",
+          "Loetud lehed, tööriistade vastused ja enda sõnad salvestatakse hilisemaks meenutamiseks eraldi."
+        ],
+        [
+          "Kinnistumine ja unustus",
+          "Seosed mõjutavad hilisemat tegevust. Üksikute mälestuste unustamise skoor ei mõjuta veel järjestust."
+        ],
+        [
+          "Mõtlemise ajastus",
+          "Iga tekstiosa signaal jõuab impulssvõrku. Seosed ja ajastus mõjutavad järgmist genereerimist."
+        ],
+        [
+          "Mälestuste valik",
+          "Valikut mõjutavad seosed, tuttavlikkus, püsivad mured ja varasemate meenutuste arv."
+        ],
+        [
+          "Mälu mõju mõttele",
+          "Kogemused võivad kaasa rääkida kogu genereerimise jooksul. Tähenduse mõistmine vajab kontrolli."
+        ],
+        [
+          "Isiklik hinnang",
+          "Uue ja vana võrdlus ning tuttavlikkus määravad, mis kergemini meenub."
+        ],
+        [
+          "Huvi ja lahtilaskmine",
+          "Sarnane kogemus võib huvi tugevdada. Aeglast hääbumist eristatakse teadlikust loobumisest."
+        ],
+        [
+          "Eelistused ja vajadused",
+          "Tähelepanust ei saa järeldada meeldimist. Püsiv lähenemine või vältimine pole tõendatud."
+        ],
+        [
+          "Mõtted ja sihid",
+          "Talletatakse ainult mudeli enda sõnad. Kirje ei anna tema eest korraldust."
+        ],
+        [
+          "Panus või loobumine",
+          "Eesmärk, võimalused ja tegelik kulu ei kujunda veel koos valikut."
+        ],
+        [
+          "Ootused maailmale",
+          "Sarnaste kogemuste alusel tehtud ennustus salvestatakse enne tegutsemist ja seda kontrollitakse hiljem."
+        ],
+        [
+          "Enesetundmine",
+          "Ennustust võrreldakse tulemusega. Võimete kohta kogutud andmed ei juhi veel valikuid."
+        ],
+        [
+          "Tagajärje mõju",
+          "Vastus võib muuta tähtsust ja seost murega. See ei tähenda automaatselt asja lahendamist."
         ],
         [
           "Järgmine valik",
-          "Tegelikust kasust või kahjust järgmise valikuni ei ole veel terviklikku teed."
-        ],
-        [
-          "Kogemuste allikad",
-          "Eristame väliseid materjale, enda ütlusi ja vastuseid. Kogemuse päritolu saab kontrollida."
-        ],
-        [
-          "Maailmamudel",
-          "Prognoose ja tulemusi saab võrrelda. See ei määra veel järgmist tegevust."
-        ],
-        [
-          "Enesetunnetus",
-          "Tegusid ja nende mõju saab talletada. Prognoosi ja võrdluse liidesed pole veel kasutusel."
+          "Kas varem võidetu või kaotatu muudab järgmist valikut? Tõendeid on veel vaja."
         ],
         [
           "Aktiivne õppimine",
-          "Oma teadmiste lünkade leidmine ja uurimine on eraldi prototüüp."
+          "Kas puuduvad teadmised ajendavad infot otsima? Seos iseseisva valikuga puudub."
         ],
         [
           "Pikaajaline areng",
-          "Kogemuste püsiv mõju eelistustele ja valikutele on eraldi prototüüp."
+          "Kas aja jooksul kogetu muudab eelistusi ja hilisemaid otsuseid?"
         ]
       ],
       "labels": [
-        "Signaal ja mõju",
-        "Pärast avanemist",
-        "Praegusesse väljundisse",
-        "Kogemus ja ütlus",
+        "Eraldi kirjed",
+        "Kiired ja aeglased seosed",
+        "Vihjed",
+        "Valitud kogemus",
         "Eelistus",
         "Vajadus",
-        "Ajend",
-        "Panus või loobumine",
-        "Luba",
-        "Vastus loetud",
-        "Mõju valikule",
-        "Võrdlus",
-        "Puuduse leidmine",
-        "Kogemuste kogunemine",
-        "Algsed sõnad",
-        "Tähtsus",
+        "Sihi teke",
+        "Valik",
+        "Ootus",
+        "Käitumise muutus",
+        "Lünga märkamine",
+        "Õppimine",
+        "Kogunemine",
+        "Kogemus ja sõnad",
+        "Võimalikud mälestused",
+        "Tuttavlikkus",
         "Kaal",
-        "Palve korral",
-        "Põhitekst",
-        "Olemasolev tekst",
-        "Loetud vastuse talletamine"
-      ]
+        "Tsitaat",
+        "Loetud vastus",
+        "Tähtsuse muutus",
+        "Tulemuse kontroll",
+        "Signaalid ja tagasiside",
+        "Lehe kinnitus",
+        "Veebipäring",
+        "Kirje või kontroll",
+        "Ainult otsing",
+        "Algne vastus",
+        "Mõju genereerimisele",
+        "Uue ja vana võrdlus",
+        "Sarnane kogemus",
+        "Lubatud päring",
+        "Mõju ülesandele",
+        "Eelistuse muutus",
+        "Sarnane võimalus"
+      ],
+      "excluded": "Ei lähe arvesse",
+      "solid": "Olemasolev tee"
     },
     "graph": {
       "nodes": [
@@ -790,6 +991,7 @@
           "id": "host",
           "group": 0,
           "state": 0,
+          "number": "01",
           "source": [
             "live_controller.py",
             "run_local_3070_live_v53_unified.py"
@@ -797,9 +999,78 @@
           "icon": "database"
         },
         {
-          "id": "browse",
+          "id": "view",
+          "group": 0,
+          "state": 3,
+          "source": [],
+          "icon": "panels-top-left"
+        },
+        {
+          "id": "brain",
           "group": 0,
           "state": 0,
+          "number": "05",
+          "source": [
+            "v54_free_engine.py"
+          ],
+          "icon": "brain"
+        },
+        {
+          "id": "request",
+          "group": 0,
+          "state": 1,
+          "number": "15",
+          "source": [
+            "UnifiedDaemonV5"
+          ],
+          "icon": "send"
+        },
+        {
+          "id": "guard",
+          "group": 0,
+          "state": 0,
+          "number": "16",
+          "source": [
+            "ws5_action_consequence.py"
+          ],
+          "icon": "shield-check"
+        },
+        {
+          "id": "tools",
+          "group": 0,
+          "state": 0,
+          "number": "17",
+          "source": [
+            "layer1_unified_state.py"
+          ],
+          "icon": "wrench"
+        },
+        {
+          "id": "web",
+          "group": 1,
+          "state": 3,
+          "source": [],
+          "icon": "globe"
+        },
+        {
+          "id": "sources",
+          "group": 1,
+          "state": 3,
+          "source": [],
+          "icon": "library"
+        },
+        {
+          "id": "search",
+          "group": 1,
+          "state": 3,
+          "source": [],
+          "icon": "search"
+        },
+        {
+          "id": "browse",
+          "group": 1,
+          "state": 0,
+          "number": "02",
           "source": [
             "l1_browser.py"
           ],
@@ -807,8 +1078,9 @@
         },
         {
           "id": "article",
-          "group": 0,
+          "group": 1,
           "state": 0,
+          "number": "03",
           "source": [
             "universal_web_extractor.py"
           ],
@@ -816,26 +1088,53 @@
         },
         {
           "id": "media",
-          "group": 0,
+          "group": 1,
           "state": 1,
+          "number": "04",
           "source": [
             "objective_multimedia_perceptor.py"
           ],
           "icon": "image"
         },
         {
-          "id": "brain",
+          "id": "other",
           "group": 1,
+          "state": 3,
+          "source": [],
+          "icon": "list-checks"
+        },
+        {
+          "id": "receipt",
+          "group": 1,
+          "state": 3,
+          "source": [],
+          "icon": "receipt-text"
+        },
+        {
+          "id": "origin",
+          "group": 2,
           "state": 0,
+          "number": "20",
           "source": [
-            "v54_free_engine.py"
+            "cognitive_v4_memory.py"
           ],
-          "icon": "brain"
+          "icon": "fingerprint"
+        },
+        {
+          "id": "decay",
+          "group": 2,
+          "state": 1,
+          "number": "09",
+          "source": [
+            "ws2_memory.py"
+          ],
+          "icon": "archive"
         },
         {
           "id": "clock",
-          "group": 1,
+          "group": 2,
           "state": 0,
+          "number": "06",
           "source": [
             "BALANCED_ENGINE.py"
           ],
@@ -843,8 +1142,9 @@
         },
         {
           "id": "select",
-          "group": 1,
+          "group": 2,
           "state": 0,
+          "number": "07",
           "source": [
             "co_running_brain.py"
           ],
@@ -852,26 +1152,19 @@
         },
         {
           "id": "recall",
-          "group": 1,
+          "group": 2,
           "state": 1,
+          "number": "08",
           "source": [
             "readback_commit_chain.py"
           ],
           "icon": "history"
         },
         {
-          "id": "decay",
-          "group": 1,
-          "state": 1,
-          "source": [
-            "ws2_memory.py"
-          ],
-          "icon": "archive"
-        },
-        {
           "id": "value",
-          "group": 2,
+          "group": 3,
           "state": 1,
+          "number": "10",
           "source": [
             "eluiga_red_core.py · Red1"
           ],
@@ -879,8 +1172,9 @@
         },
         {
           "id": "concern",
-          "group": 2,
+          "group": 3,
           "state": 1,
+          "number": "11",
           "source": [
             "eluiga_red_core.py · Red2"
           ],
@@ -888,8 +1182,9 @@
         },
         {
           "id": "taste",
-          "group": 2,
+          "group": 3,
           "state": 2,
+          "number": "12",
           "source": [
             "ws3_valuation.py"
           ],
@@ -897,8 +1192,9 @@
         },
         {
           "id": "goals",
-          "group": 2,
+          "group": 3,
           "state": 1,
+          "number": "13",
           "source": [
             "ws4_goal_extractor.py",
             "ws4_thought_decision.py"
@@ -907,71 +1203,19 @@
         },
         {
           "id": "trade",
-          "group": 2,
+          "group": 3,
           "state": 2,
+          "number": "14",
           "source": [
             "atomic_reservation_ledger.py"
           ],
           "icon": "hourglass"
         },
         {
-          "id": "request",
-          "group": 3,
-          "state": 1,
-          "source": [
-            "UnifiedDaemonV5"
-          ],
-          "icon": "send"
-        },
-        {
-          "id": "guard",
-          "group": 3,
-          "state": 0,
-          "source": [
-            "ws5_action_consequence.py"
-          ],
-          "icon": "shield-check"
-        },
-        {
-          "id": "tools",
-          "group": 3,
-          "state": 0,
-          "source": [
-            "layer1_unified_state.py"
-          ],
-          "icon": "wrench"
-        },
-        {
-          "id": "effect",
-          "group": 3,
-          "state": 1,
-          "source": [
-            "eluiga_red_core.py · Red3"
-          ],
-          "icon": "undo-2"
-        },
-        {
-          "id": "choice",
-          "group": 3,
-          "state": 2,
-          "source": [
-            "v5_live_cognition_bridge.py"
-          ],
-          "icon": "git-branch"
-        },
-        {
-          "id": "origin",
-          "group": 4,
-          "state": 0,
-          "source": [
-            "cognitive_v4_memory.py"
-          ],
-          "icon": "fingerprint"
-        },
-        {
           "id": "world",
           "group": 4,
           "state": 1,
+          "number": "21",
           "source": [
             "ws3_valuation.py"
           ],
@@ -981,15 +1225,37 @@
           "id": "self",
           "group": 4,
           "state": 1,
+          "number": "22",
           "source": [
             "ws6_precommit.py"
           ],
           "icon": "scan-eye"
         },
         {
+          "id": "effect",
+          "group": 4,
+          "state": 1,
+          "number": "18",
+          "source": [
+            "eluiga_red_core.py · Red3"
+          ],
+          "icon": "undo-2"
+        },
+        {
+          "id": "choice",
+          "group": 4,
+          "state": 2,
+          "number": "19",
+          "source": [
+            "v5_live_cognition_bridge.py"
+          ],
+          "icon": "git-branch"
+        },
+        {
           "id": "study",
           "group": 4,
           "state": 2,
+          "number": "23",
           "source": [
             "active_learning_progress.py"
           ],
@@ -999,6 +1265,7 @@
           "id": "grow",
           "group": 4,
           "state": 2,
+          "number": "24",
           "source": [
             "longitudinal_value_plasticity.py"
           ],
@@ -1008,6 +1275,46 @@
       "edges": [
         {
           "from": "host",
+          "to": "view",
+          "arrow": "-->"
+        },
+        {
+          "from": "view",
+          "to": "brain",
+          "arrow": "-->"
+        },
+        {
+          "from": "brain",
+          "to": "request",
+          "arrow": "-->"
+        },
+        {
+          "from": "request",
+          "to": "guard",
+          "arrow": "-->"
+        },
+        {
+          "from": "guard",
+          "to": "tools",
+          "arrow": "-->"
+        },
+        {
+          "from": "web",
+          "to": "sources",
+          "arrow": "-->"
+        },
+        {
+          "from": "sources",
+          "to": "search",
+          "arrow": "-->"
+        },
+        {
+          "from": "search",
+          "to": "receipt",
+          "arrow": "-->"
+        },
+        {
+          "from": "web",
           "to": "browse",
           "arrow": "-->"
         },
@@ -1017,36 +1324,46 @@
           "arrow": "-->"
         },
         {
+          "from": "article",
+          "to": "receipt",
+          "arrow": "-->"
+        },
+        {
           "from": "browse",
           "to": "media",
           "arrow": "-->"
         },
         {
-          "from": "brain",
+          "from": "media",
+          "to": "receipt",
+          "arrow": "-->"
+        },
+        {
+          "from": "other",
+          "to": "receipt",
+          "arrow": "-->"
+        },
+        {
+          "from": "origin",
+          "to": "decay",
+          "arrow": "-->",
+          "label": 0
+        },
+        {
+          "from": "decay",
           "to": "clock",
           "arrow": "<-->",
-          "label": 0
+          "label": 1
         },
         {
           "from": "clock",
           "to": "select",
           "arrow": "-->",
-          "label": 1
+          "label": 2
         },
         {
           "from": "select",
           "to": "recall",
-          "arrow": "-->"
-        },
-        {
-          "from": "recall",
-          "to": "brain",
-          "arrow": "-->",
-          "label": 2
-        },
-        {
-          "from": "brain",
-          "to": "decay",
           "arrow": "-->",
           "label": 3
         },
@@ -1075,54 +1392,44 @@
           "label": 7
         },
         {
-          "from": "request",
-          "to": "guard",
-          "arrow": "-->"
-        },
-        {
-          "from": "guard",
-          "to": "tools",
+          "from": "world",
+          "to": "self",
           "arrow": "-->",
           "label": 8
-        },
-        {
-          "from": "tools",
-          "to": "effect",
-          "arrow": "-->",
-          "label": 9
         },
         {
           "from": "effect",
           "to": "choice",
           "arrow": "-.->",
-          "label": 10
-        },
-        {
-          "from": "origin",
-          "to": "world",
-          "arrow": "-->"
-        },
-        {
-          "from": "world",
-          "to": "self",
-          "arrow": "-.->",
-          "label": 11
+          "label": 9
         },
         {
           "from": "self",
           "to": "study",
           "arrow": "-.->",
-          "label": 12
+          "label": 10
         },
         {
           "from": "study",
           "to": "grow",
           "arrow": "-.->",
-          "label": 13
+          "label": 11
+        },
+        {
+          "from": "choice",
+          "to": "grow",
+          "arrow": "-.->",
+          "label": 12
         },
         {
           "from": "brain",
-          "to": "goals",
+          "to": "origin",
+          "arrow": "-->",
+          "label": 13
+        },
+        {
+          "from": "origin",
+          "to": "select",
           "arrow": "-->",
           "label": 14
         },
@@ -1140,37 +1447,105 @@
         },
         {
           "from": "brain",
-          "to": "request",
+          "to": "goals",
           "arrow": "-->",
           "label": 17
         },
         {
-          "from": "trade",
-          "to": "choice",
-          "arrow": "-.->"
-        },
-        {
-          "from": "article",
-          "to": "brain",
+          "from": "receipt",
+          "to": "effect",
           "arrow": "-->",
           "label": 18
         },
         {
-          "from": "media",
-          "to": "brain",
+          "from": "effect",
+          "to": "value",
           "arrow": "-->",
           "label": 19
         },
         {
-          "from": "tools",
-          "to": "origin",
+          "from": "receipt",
+          "to": "self",
           "arrow": "-->",
           "label": 20
         },
         {
+          "from": "clock",
+          "to": "brain",
+          "arrow": "<-->",
+          "label": 21
+        },
+        {
+          "from": "receipt",
+          "to": "view",
+          "arrow": "-->",
+          "label": 22
+        },
+        {
+          "from": "tools",
+          "to": "browse",
+          "arrow": "-->",
+          "label": 23
+        },
+        {
+          "from": "tools",
+          "to": "other",
+          "arrow": "-->",
+          "label": 24
+        },
+        {
+          "from": "browse",
+          "to": "search",
+          "arrow": "-->",
+          "label": 25
+        },
+        {
+          "from": "receipt",
+          "to": "brain",
+          "arrow": "-->",
+          "label": 26
+        },
+        {
+          "from": "recall",
+          "to": "brain",
+          "arrow": "-->",
+          "label": 27
+        },
+        {
+          "from": "origin",
+          "to": "value",
+          "arrow": "-->",
+          "label": 28
+        },
+        {
+          "from": "origin",
+          "to": "concern",
+          "arrow": "-->",
+          "label": 29
+        },
+        {
+          "from": "guard",
+          "to": "world",
+          "arrow": "-->",
+          "label": 30
+        },
+        {
+          "from": "trade",
+          "to": "request",
+          "arrow": "-.->",
+          "label": 31
+        },
+        {
+          "from": "grow",
+          "to": "value",
+          "arrow": "-.->",
+          "label": 32
+        },
+        {
           "from": "choice",
-          "to": "grow",
-          "arrow": "-.->"
+          "to": "trade",
+          "arrow": "-.->",
+          "label": 33
         }
       ]
     }

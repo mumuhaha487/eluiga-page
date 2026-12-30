@@ -102,7 +102,8 @@ nav a:is(.active,:hover,:focus-visible):after{transform:translateX(-50%) scaleX(
 #sea-film .film-top,#artwork .film-top{padding:14px 20px}
 #sea-film h2,#artwork h2{font-size:19px;font-weight:500;margin-right:auto}
 #artwork img{width:100%;display:block;object-fit:contain;height:calc(90dvh - 76px)}
-.downloads{display:flex;flex-wrap:wrap;gap:22px;align-items:center;padding:8px 20px;color:var(--main)}
+.downloads{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center;padding:8px 20px;color:var(--main)}
+.downloads a[href$="-4k.mp4"]{font-weight:600}
 .downloads a{font-size:14px;display:flex;align-items:center;min-height:42px;text-decoration:none}
 .downloads a:hover{text-decoration:underline}
 #artwork a{color:inherit}
@@ -328,7 +329,9 @@ dialog h2{line-height:1.5;font-size:28px}
   .paths a span{font-size:18px}
   .paths a small{font-size:14px}
   .paths a svg{grid-area:1/2/3/3}
-  .downloads{gap:15px;padding-inline:12px}
+  .downloads{gap:0 13px;padding-inline:12px}
+  .downloads svg{display:none}
+  .downloads a{font-size:13px;min-height:36px}
   #artwork .film-top,#sea-film .film-top{padding-inline:14px}
   #about .sculpture{position:relative;top:0;height:clamp(200px,68vw,305px);z-index:0}
   #about .sculpture:after{display:none}
