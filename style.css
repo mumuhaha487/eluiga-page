@@ -58,12 +58,14 @@ nav a:has(.nav-line):after{display:none}
 #home{position:relative;isolation:isolate;display:grid;align-items:center;min-height:clamp(590px,85svh,min(72vw,1120px));padding:var(--nav) 0 48px;overflow:clip;background:#fcfcff}
 [data-page="index"] header:not(.scrolled,.is-open){background:linear-gradient(#fff 0%,#ffffffde 50%,transparent)}
 #seascape{position:absolute;inset:-9px;z-index:-1;pointer-events:none;mask-image:linear-gradient(to right,#0001,#0002 22%,#0006 35%,black 57%)}
-#seascape picture,#seascape img,#seascape video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:56% 44%}
+#seascape picture,#seascape img,#sea-particles,#seascape video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:56% 44%}
 @media(min-aspect-ratio:2/1) and (min-width:1240px){
   #seascape{left:auto;width:min(100%,max(1240px,180svh));mask-image:linear-gradient(to right,transparent,#0002 11%,black 49%)}
 }
-#seascape video{opacity:0;transition:opacity .85s}
+#sea-particles,#seascape video{transition:opacity .65s ease-in-out}
+#seascape video,#seascape:has(video.playing) #sea-particles,.still #sea-particles{opacity:0}
 #seascape video.playing{opacity:1}
+@media(prefers-reduced-motion:reduce){#sea-particles{display:none}}
 #about #wave,#about .sculpture img{position:absolute;inset:0;object-fit:contain;width:100%;height:100%}
 #about .sculpture img{mix-blend-mode:multiply;transition:opacity .4s}
 #about #wave.ready+img{opacity:0}
@@ -195,9 +197,18 @@ summary svg{margin-left:auto}
 summary:hover{color:var(--main)}
 details[open] summary svg{transform:rotate(45deg)}
 .band details p{margin:0 0 24px 42px}
-#entries{border-top:2px solid transparent;border-image:var(--spectrum) 1}
+.journal-window{
+  max-height:clamp(280px,56svh,480px);padding-inline:clamp(12px,2.2vw,28px);
+  overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;scroll-padding-block:12px;
+  scrollbar-width:thin;scrollbar-color:#969db9 transparent;scrollbar-gutter:stable;
+  border:1px solid var(--hair);border-radius:8px;
+  background:linear-gradient(white,white) bottom/100% 20px local no-repeat,
+    linear-gradient(transparent,#eeeff8) bottom/100% 20px no-repeat white;
+}
+.journal-window:focus-visible{outline-offset:2px}
+#entries{border-top-color:#8875c9}
 .journal-row{display:grid;grid-template-columns:22% minmax(0,1fr);gap:4%;padding:36px 0;scroll-margin-top:16px}
-.journal-row+.journal-row,.journal-bar,.change{border-top:1px solid var(--hair)}
+.journal-row+.journal-row{border-top:1px solid var(--hair)}
 .journal-meta{display:flex;flex-direction:column;gap:6px;align-items:start;font-size:14px;color:var(--main);font-variant-numeric:tabular-nums}
 .journal-meta span{display:flex;align-items:center;gap:12px;font-weight:600}
 .journal-meta span:before{content:"";width:25px;height:1px;background:currentColor}
@@ -208,14 +219,15 @@ details[open] summary svg{transform:rotate(45deg)}
 #entries p,#updates p{margin:0;line-height:1.95}
 #entries details{border-bottom:0;scroll-margin-top:15px}
 #entries details:after{display:none}
-#entries summary{width:fit-content;color:var(--main);font-size:15px;min-height:44px;padding:15px 0 6px;gap:8px}
+#entries summary{width:fit-content;color:var(--main);font-size:15px;min-height:44px;padding:15px 0 6px;gap:8px;scroll-margin-top:0}
 #entries summary svg,#journal a svg{width:16px;height:16px}
 #entries details:not([open]) summary span+span,#entries details[open] summary span:first-child{display:none}
 #entries details p,#entries details a{margin:15px 0 0}
 #journal a{display:inline-flex;align-items:center;gap:6px;font-size:15px;color:var(--blue)}
 #journal a:hover{color:var(--rose)}
-.journal-bar{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;padding:26px 0 19px}
+.journal-bar{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;padding:26px 0 14px}
 #updates{--main:var(--blue);scroll-margin-top:16px}
+#update-list{max-height:clamp(176px,34svh,232px);border-top-color:#6e94d5}
 #updates h2{font-size:23px;margin:0}
 .change{padding:24px 0}
 #updates p{font-size:16px}
