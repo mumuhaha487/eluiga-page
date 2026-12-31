@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja" data-locale="ja"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ひとこと · ELUIGA</title>
+  <meta name="description" content="ELUIGAの伝言板に言葉を残して、ほかの人のメッセージを読んでみてください。">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css?v=fd35568d6d1f">
+  <link rel="stylesheet" href="/voices.css?v=67b3c0e25d7e">
+  <script src="/voices.js?v=7bcccbed32ac" defer=""></script>
+  <script src="/site.js?v=0d31c97b86f3" defer=""></script>
+<link rel="canonical" href="https://eluiga.com/ja/voices"><link rel="alternate" hreflang="zh-CN" href="https://eluiga.com/voices"><link rel="alternate" hreflang="en" href="https://eluiga.com/en/voices"><link rel="alternate" hreflang="ja" href="https://eluiga.com/ja/voices"><link rel="alternate" hreflang="ko" href="https://eluiga.com/ko/voices"><link rel="alternate" hreflang="et" href="https://eluiga.com/et/voices"><link rel="alternate" hreflang="x-default" href="https://eluiga.com/voices"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:site_name" content="ELUIGA"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:title" content="ひとこと · ELUIGA"><meta property="og:description" content="ELUIGAの伝言板に言葉を残して、ほかの人のメッセージを読んでみてください。"><meta property="og:url" content="https://eluiga.com/ja/voices"><meta property="og:image" content="https://eluiga.com/media/eluiga-share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eluiga.com/ja/voices#page","name":"ひとこと · ELUIGA","url":"https://eluiga.com/ja/voices","inLanguage":"ja","description":"ELUIGAの伝言板に言葉を残して、ほかの人のメッセージを読んでみてください。","image":"https://eluiga.com/media/eluiga-share.jpg","isPartOf":{"@id":"https://eluiga.com/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":"https://eluiga.com/ja/","name":"ホーム"},{"@type":"ListItem","position":2,"item":"https://eluiga.com/ja/voices","name":"ひとこと"}]}}]}</script><noscript><style>
+    #viewport,.graph-tools,#map-nav,#inspector,.tools,#credits{display:none}
+    header{position:static;height:auto} .bar,nav{display:flex;flex-wrap:wrap;height:auto;position:static;transform:none}
+    .bar{padding:14px 0;gap:12px} nav{gap:12px} nav a{height:auto}
+    body:not([data-page="index"]) main{padding-top:0}
+  </style></noscript></head>
+<body id="top" data-page="voices">
+  <header>
+    <div class="bar">
+      <a href="/ja/" class="brand" aria-label="ELUIGA" data-destination="/ja/"><img src="/mark.svg" width="40" height="40" alt=""><img src="/eluiga.svg" width="107" height="23" alt="ELUIGA"></a>
+      <nav id="primary">
+        <a href="/ja/" data-copy="homeNav" data-destination="/ja/" data-section="index">ホーム</a>
+
+        <a href="/ja/architecture" data-copy="architectureNav" data-destination="/ja/architecture" data-section="architecture">システム構成</a>
+        <a href="/ja/journal" data-copy="journalNav" data-destination="/ja/journal" data-section="journal">研究ノート</a>
+        <a href="/ja/voices" data-copy="voicesNav" data-destination="/ja/voices" data-section="voices" class="active" aria-current="page">ひとこと</a>
+      </nav>
+      <div class="tools">
+        <button id="motion" hidden="" aria-label="暂停页面动画"><i data-lucide="pause"></i><i data-lucide="play"></i></button>
+        <div class="language">
+          <button id="language" aria-controls="locales" aria-expanded="false"><i data-lucide="globe"></i><span>日本語</span><i data-lucide="chevron-down"></i></button>
+          <div id="locales" hidden="">
+            <a hreflang="zh-CN" lang="zh-CN" data-destination="/voices" href="/voices" data-lang="zh">简体中文<i data-lucide="check"></i></a><a hreflang="en" lang="en" data-destination="/en/voices" href="/en/voices" data-lang="en">English<i data-lucide="check"></i></a><a hreflang="ja" lang="ja" data-destination="/ja/voices" href="/ja/voices" data-lang="ja" aria-current="true">日本語<i data-lucide="check"></i></a><a hreflang="ko" lang="ko" data-destination="/ko/voices" href="/ko/voices" data-lang="ko">한국어<i data-lucide="check"></i></a><a hreflang="et" lang="et" data-destination="/et/voices" href="/et/voices" data-lang="et">Eesti<i data-lucide="check"></i></a>
+          </div>
+        </div>
+        <a href="https://github.com/mumuhaha487/eluiga-page" target="_blank" rel="noopener noreferrer" class="github" aria-label="GitHub" title="GitHub">
+          <i data-lucide="github"></i>
+        </a>
+        <button class="menu" aria-label="菜单" aria-expanded="false" aria-controls="primary"><i data-lucide="menu"></i><i data-lucide="x"></i></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="voices" class="wrap">
+      <div class="voice-heading chapter">
+        <div>
+          <div class="eyebrow"><span>04</span> VOICES</div>
+          <h1 data-copy="heading">ひとこと</h1>
+          <p data-copy="quote">書いたときには、誰の心に残る言葉か、まだわからない。</p>
+        </div>
+        <canvas aria-hidden="true" id="sound"></canvas>
+      </div>
+      <div class="filters" role="group" aria-label="留言">
+        <button data-filter="all" aria-pressed="true" data-copy="all">すべて</button>
+        <button data-filter="verified" aria-pressed="false"><i data-voice-icon="badge-check"></i><span data-copy="verified">認証済み</span></button>
+        <button data-filter="manage" aria-pressed="false" hidden=""><i data-voice-icon="shield"></i><span data-copy="manage">管理</span></button>
+        <button id="reload"><i data-voice-icon="refresh-cw"></i></button>
+      </div>
+      <form id="compose" hidden="">
+        <div class="byline">
+          <label id="nickname"><i data-voice-icon="user-round"></i><input maxlength="24" autocomplete="nickname" id="nick" required=""></label>
+          <div id="account" hidden=""></div>
+          <button type="button" id="signin"><i data-voice-icon="github"></i><span data-copy="login">GitHub でログイン</span></button>
+          <button type="button" id="signout" hidden=""><i data-voice-icon="log-out"></i><span data-copy="logout">ログアウト</span></button>
+        </div>
+        <textarea id="draft" rows="4" maxlength="2000" required=""></textarea>
+        <div class="prose" id="preview" hidden=""></div>
+        <div class="writing">
+          <div id="format">
+            <button type="button" data-format="bold"><i data-voice-icon="bold"></i></button>
+            <button type="button" data-format="italic"><i data-voice-icon="italic"></i></button>
+            <button type="button" data-format="link"><i data-voice-icon="link"></i></button>
+            <button type="button" data-format="image"><i data-voice-icon="image"></i></button>
+            <button type="button" data-format="code"><i data-voice-icon="code"></i></button>
+          </div>
+          <button type="button" id="mode" aria-pressed="false"><i data-voice-icon="eye"></i><span></span></button>
+          <span id="counter">0 / 2000</span>
+          <button id="send" disabled=""><i data-voice-icon="send"></i><span data-copy="send">送信</span></button>
+        </div>
+      </form>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div id="blocked"></div>
+      <div id="notes" aria-live="polite"></div>
+      <div id="empty" hidden=""><i data-voice-icon="message-circle"></i><span></span></div>
+      <button id="more" hidden="" data-copy="more">もっと見る</button>
+      <noscript>JavaScript</noscript>
+      <dialog id="confirm-voice">
+        <form method="dialog">
+          <p></p>
+          <div id="challenge"></div>
+          <div class="confirm-actions">
+            <button value="cancel" data-copy="cancel">キャンセル</button>
+            <button value="ok" id="agree"></button>
+          </div>
+        </form>
+      </dialog>
+    </section>
+  </main>
+  <script type="application/json" id="page-copy">{"ja":{"heading":"ひとこと","description":"ELUIGAの伝言板に言葉を残して、ほかの人のメッセージを読んでみてください。","quote":"書いたときには、誰の心に残る言葉か、まだわからない。","all":"すべて","verified":"認証済み","manage":"管理","login":"GitHub でログイン","logout":"ログアウト","nick":"ニックネーム","draft":"今、思うことを…","preview":"プレビュー","edit":"編集","send":"送信","cancel":"キャンセル","more":"もっと見る","empty":"まだメッセージはありません。","emptyVerified":"認証済みの方の投稿はまだありません。","badge":"GitHub 認証済み","reload":"更新","bold":"太字","italic":"斜体","link":"リンク","image":"外部画像の URL","code":"コード","loadImage":"外部画像を表示","imageFailed":"画像を読み込めません","noPreview":"内容がありません","delete":"削除","hide":"非表示","restore":"再表示","report":"報告","reports":"報告件数","dismiss":"報告を解除","ban":"投稿を禁止","unban":"制限解除","blocked":"このアカウントまたは端末から投稿できません。","hidden":"非表示","confirm":"確認","askDelete":"この投稿を完全に削除しますか？","askReport":"この投稿を管理者に報告しますか？","askBan":"このアカウントまたは匿名ブラウザからの投稿を禁止しますか？","reported":"報告を受け付けました。","sent":"投稿しました。","verify":"確認できませんでした。もう一度お試しください。","checking":"確認中…","name":"別の名前を1〜24文字の文字か数字で入力してください。","length":"1〜2,000文字で入力してください。","limit":"投稿の上限に達しました。しばらくお待ちください。","duplicate":"同じ内容が投稿されています。","unavailable":"接続できません。再読み込みしてください。","denied":"権限がありません。再読み込みしてください。","auth":"GitHub ログインが完了しませんでした。","missing":"投稿が見つかりません。"}}</script>
+
+
+
+  <footer>
+    <div class="wrap">
+      <a href="/ja/" class="brand" aria-label="ELUIGA" data-destination="/ja/"><img src="/mark.svg" width="40" height="40" alt=""><img src="/eluiga.svg" width="107" height="23" alt="ELUIGA"></a>
+      <button id="credits" data-copy="art">ビジュアルについて</button>
+      <a class="circle" href="#top" aria-label="回到顶部"><i data-lucide="arrow-up"></i></a>
+    </div>
+  </footer>
+  <dialog id="reader" aria-labelledby="article-title">
+    <div class="reader-top">
+      <div class="eyebrow"></div>
+      <button class="close circle" aria-label="关闭"><i data-lucide="x"></i></button>
+    </div>
+    <article tabindex="0"></article>
+  </dialog></body></html>

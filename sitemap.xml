@@ -5,11 +5,6 @@
   <url><loc>https://eluiga.com/ja/</loc></url>
   <url><loc>https://eluiga.com/ko/</loc></url>
   <url><loc>https://eluiga.com/et/</loc></url>
-  <url><loc>https://eluiga.com/research</loc></url>
-  <url><loc>https://eluiga.com/en/research</loc></url>
-  <url><loc>https://eluiga.com/ja/research</loc></url>
-  <url><loc>https://eluiga.com/ko/research</loc></url>
-  <url><loc>https://eluiga.com/et/research</loc></url>
   <url><loc>https://eluiga.com/architecture</loc></url>
   <url><loc>https://eluiga.com/en/architecture</loc></url>
   <url><loc>https://eluiga.com/ja/architecture</loc></url>
@@ -20,4 +15,9 @@
   <url><loc>https://eluiga.com/ja/journal</loc></url>
   <url><loc>https://eluiga.com/ko/journal</loc></url>
   <url><loc>https://eluiga.com/et/journal</loc></url>
+  <url><loc>https://eluiga.com/voices</loc></url>
+  <url><loc>https://eluiga.com/en/voices</loc></url>
+  <url><loc>https://eluiga.com/ja/voices</loc></url>
+  <url><loc>https://eluiga.com/ko/voices</loc></url>
+  <url><loc>https://eluiga.com/et/voices</loc></url>
 </urlset>

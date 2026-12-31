@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN" data-locale="zh"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>留声 · ELUIGA 艾露伊卡</title>
+  <meta name="description" content="在艾露伊卡的留言板上写下你想留下的话，读一读其他人的来信。">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css?v=fd35568d6d1f">
+  <link rel="stylesheet" href="/voices.css?v=67b3c0e25d7e">
+  <script src="/voices.js?v=7bcccbed32ac" defer=""></script>
+  <script src="/site.js?v=0d31c97b86f3" defer=""></script>
+<link rel="canonical" href="https://eluiga.com/voices"><link rel="alternate" hreflang="zh-CN" href="https://eluiga.com/voices"><link rel="alternate" hreflang="en" href="https://eluiga.com/en/voices"><link rel="alternate" hreflang="ja" href="https://eluiga.com/ja/voices"><link rel="alternate" hreflang="ko" href="https://eluiga.com/ko/voices"><link rel="alternate" hreflang="et" href="https://eluiga.com/et/voices"><link rel="alternate" hreflang="x-default" href="https://eluiga.com/voices"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:site_name" content="ELUIGA"><meta property="og:type" content="website"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="留声 · ELUIGA 艾露伊卡"><meta property="og:description" content="在艾露伊卡的留言板上写下你想留下的话，读一读其他人的来信。"><meta property="og:url" content="https://eluiga.com/voices"><meta property="og:image" content="https://eluiga.com/media/eluiga-share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eluiga.com/voices#page","name":"留声 · ELUIGA 艾露伊卡","url":"https://eluiga.com/voices","inLanguage":"zh-CN","description":"在艾露伊卡的留言板上写下你想留下的话，读一读其他人的来信。","image":"https://eluiga.com/media/eluiga-share.jpg","isPartOf":{"@id":"https://eluiga.com/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":"https://eluiga.com/","name":"首页"},{"@type":"ListItem","position":2,"item":"https://eluiga.com/voices","name":"留声"}]}}]}</script><noscript><style>
+    #viewport,.graph-tools,#map-nav,#inspector,.tools,#credits{display:none}
+    header{position:static;height:auto} .bar,nav{display:flex;flex-wrap:wrap;height:auto;position:static;transform:none}
+    .bar{padding:14px 0;gap:12px} nav{gap:12px} nav a{height:auto}
+    body:not([data-page="index"]) main{padding-top:0}
+  </style></noscript></head>
+<body id="top" data-page="voices">
+  <header>
+    <div class="bar">
+      <a href="/" class="brand" aria-label="ELUIGA" data-destination="/"><img src="/mark.svg" width="40" height="40" alt=""><img src="/eluiga.svg" width="107" height="23" alt="ELUIGA"></a>
+      <nav id="primary">
+        <a href="/" data-copy="homeNav" data-destination="/" data-section="index">首页</a>
+
+        <a href="/architecture" data-copy="architectureNav" data-destination="/architecture" data-section="architecture">系统架构</a>
+        <a href="/journal" data-copy="journalNav" data-destination="/journal" data-section="journal">研究手记</a>
+        <a href="/voices" data-copy="voicesNav" data-destination="/voices" data-section="voices" class="active" aria-current="page">留声</a>
+      </nav>
+      <div class="tools">
+        <button id="motion" hidden="" aria-label="暂停页面动画"><i data-lucide="pause"></i><i data-lucide="play"></i></button>
+        <div class="language">
+          <button id="language" aria-controls="locales" aria-expanded="false"><i data-lucide="globe"></i><span>中文</span><i data-lucide="chevron-down"></i></button>
+          <div id="locales" hidden="">
+            <a hreflang="zh-CN" lang="zh-CN" data-destination="/voices" href="/voices" data-lang="zh" aria-current="true">简体中文<i data-lucide="check"></i></a><a hreflang="en" lang="en" data-destination="/en/voices" href="/en/voices" data-lang="en">English<i data-lucide="check"></i></a><a hreflang="ja" lang="ja" data-destination="/ja/voices" href="/ja/voices" data-lang="ja">日本語<i data-lucide="check"></i></a><a hreflang="ko" lang="ko" data-destination="/ko/voices" href="/ko/voices" data-lang="ko">한국어<i data-lucide="check"></i></a><a hreflang="et" lang="et" data-destination="/et/voices" href="/et/voices" data-lang="et">Eesti<i data-lucide="check"></i></a>
+          </div>
+        </div>
+        <a href="https://github.com/mumuhaha487/eluiga-page" target="_blank" rel="noopener noreferrer" class="github" aria-label="GitHub" title="GitHub">
+          <i data-lucide="github"></i>
+        </a>
+        <button class="menu" aria-label="菜单" aria-expanded="false" aria-controls="primary"><i data-lucide="menu"></i><i data-lucide="x"></i></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="voices" class="wrap">
+      <div class="voice-heading chapter">
+        <div>
+          <div class="eyebrow"><span>04</span> VOICES</div>
+          <h1 data-copy="heading">留声</h1>
+          <p data-copy="quote">有些话写下的时候，并不知道会被谁记住。</p>
+        </div>
+        <canvas aria-hidden="true" id="sound"></canvas>
+      </div>
+      <div class="filters" role="group" aria-label="留言">
+        <button data-filter="all" aria-pressed="true" data-copy="all">全部留言</button>
+        <button data-filter="verified" aria-pressed="false"><i data-voice-icon="badge-check"></i><span data-copy="verified">已认证</span></button>
+        <button data-filter="manage" aria-pressed="false" hidden=""><i data-voice-icon="shield"></i><span data-copy="manage">管理</span></button>
+        <button id="reload"><i data-voice-icon="refresh-cw"></i></button>
+      </div>
+      <form id="compose" hidden="">
+        <div class="byline">
+          <label id="nickname"><i data-voice-icon="user-round"></i><input maxlength="24" autocomplete="nickname" id="nick" required=""></label>
+          <div id="account" hidden=""></div>
+          <button type="button" id="signin"><i data-voice-icon="github"></i><span data-copy="login">GitHub 登录</span></button>
+          <button type="button" id="signout" hidden=""><i data-voice-icon="log-out"></i><span data-copy="logout">退出</span></button>
+        </div>
+        <textarea id="draft" rows="4" maxlength="2000" required=""></textarea>
+        <div class="prose" id="preview" hidden=""></div>
+        <div class="writing">
+          <div id="format">
+            <button type="button" data-format="bold"><i data-voice-icon="bold"></i></button>
+            <button type="button" data-format="italic"><i data-voice-icon="italic"></i></button>
+            <button type="button" data-format="link"><i data-voice-icon="link"></i></button>
+            <button type="button" data-format="image"><i data-voice-icon="image"></i></button>
+            <button type="button" data-format="code"><i data-voice-icon="code"></i></button>
+          </div>
+          <button type="button" id="mode" aria-pressed="false"><i data-voice-icon="eye"></i><span></span></button>
+          <span id="counter">0 / 2000</span>
+          <button id="send" disabled=""><i data-voice-icon="send"></i><span data-copy="send">发送</span></button>
+        </div>
+      </form>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div id="blocked"></div>
+      <div id="notes" aria-live="polite"></div>
+      <div id="empty" hidden=""><i data-voice-icon="message-circle"></i><span></span></div>
+      <button id="more" hidden="" data-copy="more">更多留言</button>
+      <noscript>JavaScript</noscript>
+      <dialog id="confirm-voice">
+        <form method="dialog">
+          <p></p>
+          <div id="challenge"></div>
+          <div class="confirm-actions">
+            <button value="cancel" data-copy="cancel">取消</button>
+            <button value="ok" id="agree"></button>
+          </div>
+        </form>
+      </dialog>
+    </section>
+  </main>
+  <script type="application/json" id="page-copy">{"zh":{"heading":"留声","description":"在艾露伊卡的留言板上写下你想留下的话，读一读其他人的来信。","quote":"有些话写下的时候，并不知道会被谁记住。","all":"全部留言","verified":"已认证","manage":"管理","login":"GitHub 登录","logout":"退出","nick":"你的昵称","draft":"写下此刻的想法…","preview":"预览","edit":"编辑","send":"发送","cancel":"取消","more":"更多留言","empty":"还没有留言。","emptyVerified":"还没有来自认证用户的留言。","badge":"已通过 GitHub 验证","reload":"刷新留言","bold":"加粗","italic":"斜体","link":"插入链接","image":"插入外链图片","code":"代码","loadImage":"查看外部图片","imageFailed":"图片加载失败","noPreview":"暂无内容","delete":"删除","hide":"隐藏","restore":"恢复显示","report":"举报","reports":"举报数","dismiss":"清除举报","ban":"禁止留言","unban":"解除限制","blocked":"当前账号或设备已被限制留言。","hidden":"已隐藏","confirm":"确认","askDelete":"永久删除这条留言？","askReport":"将这条留言交给管理员核查？","askBan":"限制这个 GitHub 账号或匿名浏览器继续留言？","reported":"这条留言已提交核查。","sent":"留言已发布。","verify":"验证未完成，请重试。","checking":"正在验证…","name":"请换一个昵称，使用 1 至 24 个文字或数字。","length":"请输入 1 至 2,000 字。","limit":"发送得太频繁了，请稍后再试。","duplicate":"刚刚已经有人留下了相同内容。","unavailable":"暂时无法连接，请稍后刷新。","denied":"没有操作权限，请刷新。","auth":"GitHub 登录未完成。","missing":"这条留言已不存在。"}}</script>
+
+
+
+  <footer>
+    <div class="wrap">
+      <a href="/" class="brand" aria-label="ELUIGA" data-destination="/"><img src="/mark.svg" width="40" height="40" alt=""><img src="/eluiga.svg" width="107" height="23" alt="ELUIGA"></a>
+      <button id="credits" data-copy="art">视觉说明</button>
+      <a class="circle" href="#top" aria-label="回到顶部"><i data-lucide="arrow-up"></i></a>
+    </div>
+  </footer>
+  <dialog id="reader" aria-labelledby="article-title">
+    <div class="reader-top">
+      <div class="eyebrow"></div>
+      <button class="close circle" aria-label="关闭"><i data-lucide="x"></i></button>
+    </div>
+    <article tabindex="0"></article>
+  </dialog></body></html>
