@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ja" data-locale="ja"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>システム構成 · ELUIGA</title>
+  <meta name="description" content="ELUIGA V5.4.2：ウェブの知覚から行動と成長まで、24 機能の検証状況。">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css?v=cc0c92930c59">
+  <link rel="stylesheet" href="/map.css?v=bb3e7baeb1af">
+  <script src="/site.js?v=794b0244f50c" defer=""></script>
+<link rel="canonical" href="https://eluiga.com/ja/architecture"><link rel="alternate" hreflang="zh-CN" href="https://eluiga.com/architecture"><link rel="alternate" hreflang="en" href="https://eluiga.com/en/architecture"><link rel="alternate" hreflang="ja" href="https://eluiga.com/ja/architecture"><link rel="alternate" hreflang="ko" href="https://eluiga.com/ko/architecture"><link rel="alternate" hreflang="et" href="https://eluiga.com/et/architecture"><link rel="alternate" hreflang="x-default" href="https://eluiga.com/architecture"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:site_name" content="ELUIGA"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:title" content="システム構成 · ELUIGA"><meta property="og:description" content="ELUIGA V5.4.2：ウェブの知覚から行動と成長まで、24 機能の検証状況。"><meta property="og:url" content="https://eluiga.com/ja/architecture"><meta property="og:image" content="https://eluiga.com/media/eluiga-share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eluiga.com/ja/architecture#page","name":"システム構成 · ELUIGA","url":"https://eluiga.com/ja/architecture","inLanguage":"ja","description":"ELUIGA V5.4.2：ウェブの知覚から行動と成長まで、24 機能の検証状況。","image":"https://eluiga.com/media/eluiga-share.jpg","isPartOf":{"@id":"https://eluiga.com/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":"https://eluiga.com/ja/","name":"ホーム"},{"@type":"ListItem","position":2,"item":"https://eluiga.com/ja/architecture","name":"システム構成"}]}}]}</script><noscript><style>
+    #viewport,.graph-tools,#map-nav,#inspector,.tools,#watch,#sea-watch,#credits{display:none}
+    header{position:static;height:auto} .bar,nav{display:flex;flex-wrap:wrap;height:auto;position:static;transform:none}
+    .bar{padding:14px 0;gap:12px} nav{gap:12px} nav a{height:auto}
+    body:not([data-page="index"]) main{padding-top:0}
+  </style></noscript></head>
+<body id="top" data-page="architecture">
+  <header>
+    <div class="bar">
+      <a href="/ja/" class="brand" aria-label="ELUIGA" data-destination="/ja/"><img src="/mark.svg" width="40" height="40" alt=""><img src="/eluiga.svg" width="107" height="23" alt="ELUIGA"></a>
+      <nav id="primary">
+        <a href="/ja/" data-copy="homeNav" data-destination="/ja/" data-section="index">ホーム</a>
+        <a href="/ja/research" data-copy="researchNav" data-destination="/ja/research" data-section="research">研究テーマ</a>
+        <a href="/ja/architecture" data-copy="architectureNav" data-destination="/ja/architecture" data-section="architecture" class="active" aria-current="page">システム構成</a>
+        <a href="/ja/journal" data-copy="journalNav" data-destination="/ja/journal" data-section="journal">研究ノート</a>
+      </nav>
+      <div class="tools">
+        <button id="motion" hidden="" aria-label="暂停页面动画"><i data-lucide="pause"></i><i data-lucide="play"></i></button>
+        <div class="language">
+          <button id="language" aria-controls="locales" aria-expanded="false"><i data-lucide="globe"></i><span>日本語</span><i data-lucide="chevron-down"></i></button>
+          <div id="locales" hidden="">
+            <a hreflang="zh-CN" lang="zh-CN" data-destination="/architecture" href="/architecture" data-lang="zh">简体中文<i data-lucide="check"></i></a><a hreflang="en" lang="en" data-destination="/en/architecture" href="/en/architecture" data-lang="en">English<i data-lucide="check"></i></a><a hreflang="ja" lang="ja" data-destination="/ja/architecture" href="/ja/architecture" data-lang="ja" aria-current="true">日本語<i data-lucide="check"></i></a><a hreflang="ko" lang="ko" data-destination="/ko/architecture" href="/ko/architecture" data-lang="ko">한국어<i data-lucide="check"></i></a><a hreflang="et" lang="et" data-destination="/et/architecture" href="/et/architecture" data-lang="et">Eesti<i data-lucide="check"></i></a>
+          </div>
+        </div>
+        <a href="https://github.com/mumuhaha487/eluiga-page" target="_blank" rel="noopener noreferrer" class="github" aria-label="GitHub" title="GitHub">
+          <i data-lucide="github"></i>
+        </a>
+        <button class="menu" aria-label="菜单" aria-expanded="false" aria-controls="primary"><i data-lucide="menu"></i><i data-lucide="x"></i></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="architecture" class="band">
+      <div class="map-top">
+        <div class="chapter">
+          <div class="eyebrow"><span>03</span> ARCHITECTURE</div>
+          <h1 data-copy="heading">システム構成</h1>
+        </div>
+        <div class="version">V5.4.2 <span data-copy="release">24 機能</span></div>
+      </div>
+      <div class="graph-tools">
+        <div id="legend"></div>
+        <div class="path-key"><span data-copy="solid">既存の経路</span><span data-copy="dashed">接続・検証待ち</span></div>
+        <div class="map-views">
+          <button data-view="group" aria-controls="viewport"><i data-lucide="panels-top-left"></i><span data-copy="groupView">グループ</span></button>
+          <button data-view="all" aria-controls="viewport"><i data-lucide="waypoints"></i><span data-copy="allView">全体図</span></button>
+        </div>
+        <div class="map-controls">
+          <button data-control="minus"><i data-lucide="minus"></i></button>
+          <output id="zoom">100%</output>
+          <button data-control="plus"><i data-lucide="plus"></i></button>
+          <button data-control="fit"><i data-lucide="maximize"></i></button>
+          <button data-control="reset"><i data-lucide="rotate-ccw"></i></button>
+        </div>
+      </div>
+      <div id="map-nav"></div>
+      <div id="viewport">
+        <div id="bounds">
+          <div id="network">
+            <svg id="wires" aria-hidden="true"></svg>
+            <div id="columns"></div>
+          </div>
+        </div>
+      </div>
+      <aside id="inspector" aria-live="polite"></aside>
+    <details class="map-text"><summary>構成図のテキスト版<i data-lucide="plus"></i></summary><h3>実行と行動</h3><dl><dt data-state="0">01 · 起動と保存<small>検証済み</small></dt><dd>人が同じ個体を起動・再開します。6 つのデータベースをまとめて保存し、中断地点から再開できます。</dd><dt data-state="3">現在の状況<small>集計対象外</small></dt><dd>文脈、ページ内の位置、リンクを復元し、移動に成功すると更新します。</dd><dt data-state="0">05 · 90億パラメータモデル<small>検証済み</small></dt><dd>読み取り、生成し、トークンごとに書き戻します。NF4 + v18 で重みは固定です。</dd><dt data-state="1">15 · 自発的な依頼と委任<small>一部検証済み</small></dt><dd>閲覧や確認を依頼することも、考えるだけにとどめることも、沈黙や撤回を選ぶこともできます。</dd><dt data-state="0">16 · 実行許可の確認<small>検証済み</small></dt><dd>Helium が依頼を翻訳し、逆方向からも確認します。元の発言、ページ、対象をローカルで照合します。</dd><dt data-state="0">17 · 実行と結果の通知<small>検証済み</small></dt><dd>10 種類の操作のうち許可されたものだけを実行し、結果を返します。</dd></dl><h3>ネットと知覚</h3><dl><dt data-state="3">公開ウェブ<small>集計対象外</small></dt><dd>ニュース、掲示板、ブログ、技術、動画、ポッドキャスト、図書、科学のサイトが情報源です。</dd><dt data-state="3">索引とリアルタイム検索<small>集計対象外</small></dt><dd>23 の情報源は索引の更新だけに使い、別に 4 つの公開検索サービスを利用します。</dd><dt data-state="3">検索候補<small>集計対象外</small></dt><dd>タイトル、URL、出典、取得可能な要約だけを返します。リンクを開くには再度依頼が必要です。</dd><dt data-state="0">02 · 依頼に応じた閲覧<small>検証済み</small></dt><dd>許可された検索、ページやリンクの表示、次の段落への移動、前のページへの移動のみ行います。自動巡回はしません。</dd><dt data-state="0">03 · ウェブ本文<small>検証済み</small></dt><dd>メニューを除いて本文を分割し、見えるリンクと末尾の公開コメントを残します。</dd><dt data-state="1">04 · 画像・音声・動画<small>一部検証済み</small></dt><dd>冒頭に説明、字幕、書き起こしを添えられます。映像と音声は直接知覚できません。</dd><dt data-state="3">記録と確認<small>集計対象外</small></dt><dd>リンクの一覧、ブックマーク、履歴の閲覧、計算や事実の確認を行います。</dd><dt data-state="3">ページ位置と実行結果<small>集計対象外</small></dt><dd>成功、失敗、不明、未確認を区別します。実際に読んだ部分だけが経験になります。</dd></dl><h3>思考と記憶</h3><dl><dt data-state="0">20 · 経験の出どころ<small>検証済み</small></dt><dd>読んだページ、ツールの結果、自分の発言を分けて保存し、後で取り出せます。</dd><dt data-state="1">09 · 記憶の定着と忘却<small>一部検証済み</small></dt><dd>連想の痕跡は後の活動に影響します。個別の忘却スコアは順位付けに未使用です。</dd><dt data-state="0">06 · 静かな活動と思考の時機<small>検証済み</small></dt><dd>各トークンの信号がスパイキング網に入り、連想とスケジュールが次の生成に影響します。</dd><dt data-state="0">07 · 連想と経験の選択<small>検証済み</small></dt><dd>連想、なじみ、気がかりを比較し、過去の想起回数も選択に反映します。</dd><dt data-state="1">08 · 思考中の想起<small>一部検証済み</small></dt><dd>過去の経験は生成全体に関われます。意味の理解は未検証です。</dd></dl><h3>評価と目的</h3><dl><dt data-state="1">10 · 個人的な評価の起点<small>一部検証済み</small></dt><dd>新旧の違いやなじみの程度が、どの経験を思い出しやすいかに影響します。</dd><dt data-state="1">11 · 気がかりと手放すこと<small>一部検証済み</small></dt><dd>似た経験が関心を強めることがあります。時間による減衰と明示的な撤回は区別します。</dd><dt data-state="2">12 · 好き嫌い・関心・欲求<small>完了の根拠不足</small></dt><dd>関心だけでは好き嫌いは判断できません。安定して近づく、避けるといった傾向は未確認です。</dd><dt data-state="1">13 · 考え・立場・目標<small>一部検証済み</small></dt><dd>モデル自身の発言のみを抜き出します。記録が代理で依頼を出すことはありません。</dd><dt data-state="2">14 · 力を注ぐか手放すか<small>完了の根拠不足</small></dt><dd>目標、機会、実際の負担を合わせて選択する仕組みが不足しています。</dd></dl><h3>結果と成長</h3><dl><dt data-state="1">21 · 世界への予測<small>一部検証済み</small></dt><dd>似た経験から結果を予測し、実行前に記録して事後に照合します。</dd><dt data-state="1">22 · 自己認識<small>一部検証済み</small></dt><dd>予測と結果を照合します。能力の記録はまだ選択に反映されません。</dd><dt data-state="1">18 · 結果が自分に及ぼす影響<small>一部検証済み</small></dt><dd>結果によって重要度や気がかりとの関連が変わります。解決したとは決めつけません。</dd><dt data-state="2">19 · 次の選択への影響<small>完了の根拠不足</small></dt><dd>過去の損得で次の選択が変わるかは検証が必要です。</dd><dt data-state="2">23 · 自発的な学習<small>完了の根拠不足</small></dt><dd>知識の不足に気づいて情報を探せるか。自発的な選択とは未接続です。</dd><dt data-state="2">24 · 長期的な成長<small>完了の根拠不足</small></dt><dd>経験の積み重ねが好みやその後の判断を変えるでしょうか。</dd></dl></details></section>
+  </main>
+  <script type="application/json" id="page-copy">{"ja":{"heading":"システム構成","description":"ELUIGA V5.4.2：ウェブの知覚から行動と成長まで、24 機能の検証状況。","status":["検証済み","一部検証済み","完了の根拠不足","外部情報源・データ・状態・インターフェース"],"dashed":"接続・検証待ち","tools":["縮小","拡大","全体を表示","表示を戻す","選択を解除"],"release":"24 機能","groupView":"グループ","allView":"全体図","badges":["検証済み","一部検証","根拠不足","対象外"],"source":"ソース","links":"関連項目","groups":["実行と行動","ネットと知覚","思考と記憶","評価と目的","結果と成長"],"nodes":[["起動と保存","人が同じ個体を起動・再開します。6 つのデータベースをまとめて保存し、中断地点から再開できます。"],["現在の状況","文脈、ページ内の位置、リンクを復元し、移動に成功すると更新します。"],["90億パラメータモデル","読み取り、生成し、トークンごとに書き戻します。NF4 + v18 で重みは固定です。"],["自発的な依頼と委任","閲覧や確認を依頼することも、考えるだけにとどめることも、沈黙や撤回を選ぶこともできます。"],["実行許可の確認","Helium が依頼を翻訳し、逆方向からも確認します。元の発言、ページ、対象をローカルで照合します。"],["実行と結果の通知","10 種類の操作のうち許可されたものだけを実行し、結果を返します。"],["公開ウェブ","ニュース、掲示板、ブログ、技術、動画、ポッドキャスト、図書、科学のサイトが情報源です。"],["索引とリアルタイム検索","23 の情報源は索引の更新だけに使い、別に 4 つの公開検索サービスを利用します。"],["検索候補","タイトル、URL、出典、取得可能な要約だけを返します。リンクを開くには再度依頼が必要です。"],["依頼に応じた閲覧","許可された検索、ページやリンクの表示、次の段落への移動、前のページへの移動のみ行います。自動巡回はしません。"],["ウェブ本文","メニューを除いて本文を分割し、見えるリンクと末尾の公開コメントを残します。"],["画像・音声・動画","冒頭に説明、字幕、書き起こしを添えられます。映像と音声は直接知覚できません。"],["記録と確認","リンクの一覧、ブックマーク、履歴の閲覧、計算や事実の確認を行います。"],["ページ位置と実行結果","成功、失敗、不明、未確認を区別します。実際に読んだ部分だけが経験になります。"],["経験の出どころ","読んだページ、ツールの結果、自分の発言を分けて保存し、後で取り出せます。"],["記憶の定着と忘却","連想の痕跡は後の活動に影響します。個別の忘却スコアは順位付けに未使用です。"],["静かな活動と思考の時機","各トークンの信号がスパイキング網に入り、連想とスケジュールが次の生成に影響します。"],["連想と経験の選択","連想、なじみ、気がかりを比較し、過去の想起回数も選択に反映します。"],["思考中の想起","過去の経験は生成全体に関われます。意味の理解は未検証です。"],["個人的な評価の起点","新旧の違いやなじみの程度が、どの経験を思い出しやすいかに影響します。"],["気がかりと手放すこと","似た経験が関心を強めることがあります。時間による減衰と明示的な撤回は区別します。"],["好き嫌い・関心・欲求","関心だけでは好き嫌いは判断できません。安定して近づく、避けるといった傾向は未確認です。"],["考え・立場・目標","モデル自身の発言のみを抜き出します。記録が代理で依頼を出すことはありません。"],["力を注ぐか手放すか","目標、機会、実際の負担を合わせて選択する仕組みが不足しています。"],["世界への予測","似た経験から結果を予測し、実行前に記録して事後に照合します。"],["自己認識","予測と結果を照合します。能力の記録はまだ選択に反映されません。"],["結果が自分に及ぼす影響","結果によって重要度や気がかりとの関連が変わります。解決したとは決めつけません。"],["次の選択への影響","過去の損得で次の選択が変わるかは検証が必要です。"],["自発的な学習","知識の不足に気づいて情報を探せるか。自発的な選択とは未接続です。"],["長期的な成長","経験の積み重ねが好みやその後の判断を変えるでしょうか。"]],"labels":["個別に保存","速い連想と遅い連想","連想の手がかり","選んだ経験","好き嫌い","欲求","目的の形成","選択","予測","行動の変化","不足に気づく","学習","蓄積","経験と発言","経験の候補","なじみ","重み付け","発言の抜粋","結果の読了","重要度の更新","結果の照合","トークンごとの活動と応答","ページの確認","閲覧依頼","記録・確認","検索のみ","結果の原文","今回の生成に反映","新旧の比較","似た経験","許可された依頼","委任に影響","好みの変化","似た機会との再会"],"excluded":"集計対象外","solid":"既存の経路"},"graph":{"nodes":[{"id":"host","group":0,"state":0,"number":"01","source":["live_controller.py","run_local_3070_live_v53_unified.py"],"icon":"database"},{"id":"view","group":0,"state":3,"source":[],"icon":"panels-top-left"},{"id":"brain","group":0,"state":0,"number":"05","source":["v54_free_engine.py"],"icon":"brain"},{"id":"request","group":0,"state":1,"number":"15","source":["UnifiedDaemonV5"],"icon":"send"},{"id":"guard","group":0,"state":0,"number":"16","source":["ws5_action_consequence.py"],"icon":"shield-check"},{"id":"tools","group":0,"state":0,"number":"17","source":["layer1_unified_state.py"],"icon":"wrench"},{"id":"web","group":1,"state":3,"source":[],"icon":"globe"},{"id":"sources","group":1,"state":3,"source":[],"icon":"library"},{"id":"search","group":1,"state":3,"source":[],"icon":"search"},{"id":"browse","group":1,"state":0,"number":"02","source":["l1_browser.py"],"icon":"globe"},{"id":"article","group":1,"state":0,"number":"03","source":["universal_web_extractor.py"],"icon":"file-text"},{"id":"media","group":1,"state":1,"number":"04","source":["objective_multimedia_perceptor.py"],"icon":"image"},{"id":"other","group":1,"state":3,"source":[],"icon":"list-checks"},{"id":"receipt","group":1,"state":3,"source":[],"icon":"receipt-text"},{"id":"origin","group":2,"state":0,"number":"20","source":["cognitive_v4_memory.py"],"icon":"fingerprint"},{"id":"decay","group":2,"state":1,"number":"09","source":["ws2_memory.py"],"icon":"archive"},{"id":"clock","group":2,"state":0,"number":"06","source":["BALANCED_ENGINE.py"],"icon":"activity"},{"id":"select","group":2,"state":0,"number":"07","source":["co_running_brain.py"],"icon":"route"},{"id":"recall","group":2,"state":1,"number":"08","source":["readback_commit_chain.py"],"icon":"history"},{"id":"value","group":3,"state":1,"number":"10","source":["eluiga_red_core.py · Red1"],"icon":"scale"},{"id":"concern","group":3,"state":1,"number":"11","source":["eluiga_red_core.py · Red2"],"icon":"bookmark"},{"id":"taste","group":3,"state":2,"number":"12","source":["ws3_valuation.py"],"icon":"heart"},{"id":"goals","group":3,"state":1,"number":"13","source":["ws4_goal_extractor.py","ws4_thought_decision.py"],"icon":"target"},{"id":"trade","group":3,"state":2,"number":"14","source":["atomic_reservation_ledger.py"],"icon":"hourglass"},{"id":"world","group":4,"state":1,"number":"21","source":["ws3_valuation.py"],"icon":"orbit"},{"id":"self","group":4,"state":1,"number":"22","source":["ws6_precommit.py"],"icon":"scan-eye"},{"id":"effect","group":4,"state":1,"number":"18","source":["eluiga_red_core.py · Red3"],"icon":"undo-2"},{"id":"choice","group":4,"state":2,"number":"19","source":["v5_live_cognition_bridge.py"],"icon":"git-branch"},{"id":"study","group":4,"state":2,"number":"23","source":["active_learning_progress.py"],"icon":"book-open"},{"id":"grow","group":4,"state":2,"number":"24","source":["longitudinal_value_plasticity.py"],"icon":"sprout"}],"edges":[{"from":"host","to":"view","arrow":"-->"},{"from":"view","to":"brain","arrow":"-->"},{"from":"brain","to":"request","arrow":"-->"},{"from":"request","to":"guard","arrow":"-->"},{"from":"guard","to":"tools","arrow":"-->"},{"from":"web","to":"sources","arrow":"-->"},{"from":"sources","to":"search","arrow":"-->"},{"from":"search","to":"receipt","arrow":"-->"},{"from":"web","to":"browse","arrow":"-->"},{"from":"browse","to":"article","arrow":"-->"},{"from":"article","to":"receipt","arrow":"-->"},{"from":"browse","to":"media","arrow":"-->"},{"from":"media","to":"receipt","arrow":"-->"},{"from":"other","to":"receipt","arrow":"-->"},{"from":"origin","to":"decay","arrow":"-->","label":0},{"from":"decay","to":"clock","arrow":"\u003c-->","label":1},{"from":"clock","to":"select","arrow":"-->","label":2},{"from":"select","to":"recall","arrow":"-->","label":3},{"from":"value","to":"taste","arrow":"-.->","label":4},{"from":"concern","to":"taste","arrow":"-.->","label":5},{"from":"taste","to":"goals","arrow":"-.->","label":6},{"from":"goals","to":"trade","arrow":"-.->","label":7},{"from":"world","to":"self","arrow":"-->","label":8},{"from":"effect","to":"choice","arrow":"-.->","label":9},{"from":"self","to":"study","arrow":"-.->","label":10},{"from":"study","to":"grow","arrow":"-.->","label":11},{"from":"choice","to":"grow","arrow":"-.->","label":12},{"from":"brain","to":"origin","arrow":"-->","label":13},{"from":"origin","to":"select","arrow":"-->","label":14},{"from":"value","to":"select","arrow":"-->","label":15},{"from":"concern","to":"select","arrow":"-->","label":16},{"from":"brain","to":"goals","arrow":"-->","label":17},{"from":"receipt","to":"effect","arrow":"-->","label":18},{"from":"effect","to":"value","arrow":"-->","label":19},{"from":"receipt","to":"self","arrow":"-->","label":20},{"from":"clock","to":"brain","arrow":"\u003c-->","label":21},{"from":"receipt","to":"view","arrow":"-->","label":22},{"from":"tools","to":"browse","arrow":"-->","label":23},{"from":"tools","to":"other","arrow":"-->","label":24},{"from":"browse","to":"search","arrow":"-->","label":25},{"from":"receipt","to":"brain","arrow":"-->","label":26},{"from":"recall","to":"brain","arrow":"-->","label":27},{"from":"origin","to":"value","arrow":"-->","label":28},{"from":"origin","to":"concern","arrow":"-->","label":29},{"from":"guard","to":"world","arrow":"-->","label":30},{"from":"trade","to":"request","arrow":"-.->","label":31},{"from":"grow","to":"value","arrow":"-.->","label":32},{"from":"choice","to":"trade","arrow":"-.->","label":33}]}}</script>
+
+
+
+  <footer>
+    <div class="wrap">
+      <a href="/ja/" class="brand" aria-label="ELUIGA" data-destination="/ja/"><img src="/mark.svg" width="40" height="40" alt=""><img src="/eluiga.svg" width="107" height="23" alt="ELUIGA"></a>
+      <button id="credits" data-copy="art">ビジュアルについて</button>
+      <a class="circle" href="#top" aria-label="回到顶部"><i data-lucide="arrow-up"></i></a>
+    </div>
+  </footer>
+  <dialog id="reader" aria-labelledby="article-title">
+    <div class="reader-top">
+      <div class="eyebrow"></div>
+      <button class="close circle" aria-label="关闭"><i data-lucide="x"></i></button>
+    </div>
+    <article tabindex="0"></article>
+  </dialog></body></html>

@@ -35,11 +35,11 @@ header:after{content:"";height:2px;position:absolute;bottom:-1px;inset-inline:0;
 .brand img+img{width:98px}
 nav{position:absolute;left:50%;transform:translateX(-50%);gap:36px;white-space:nowrap;height:100%}
 nav a{display:flex;align-items:center;position:relative;height:100%;font-size:15px;font-weight:500;color:#464853}
-nav a[href^="research.html"],#research,#reader[data-note="1"]{--main:var(--violet)}
-nav a[href^="journal.html"],#journal,#reader[data-note="2"]{--main:var(--rose)}
-nav a[href^="architecture.html"],#architecture{--main:#5942bc}
+nav a[data-section="research"],nav a[href^="research.html"],#research,#reader[data-note="1"]{--main:var(--violet)}
+nav a[data-section="journal"],nav a[href^="journal.html"],#journal,#reader[data-note="2"]{--main:var(--rose)}
+nav a[data-section="architecture"],nav a[href^="architecture.html"],#architecture{--main:#5942bc}
 nav a.active{color:var(--main)}
-nav a:hover,.language button:hover,.watch:hover,#credits:hover{color:var(--main)}
+nav a:hover,.language :is(button,a):hover,.watch:hover,#credits:hover{color:var(--main)}
 nav a:after{position:absolute;content:"";width:24px;height:2px;background:var(--spectrum);border-radius:3px;left:50%;bottom:21%;transform:translateX(-50%) scaleX(0);transition:transform .35s}
 nav a:is(.active,:hover,:focus-visible):after{transform:translateX(-50%) scaleX(1)}
 .tools{gap:28px}
@@ -47,9 +47,9 @@ nav a:is(.active,:hover,:focus-visible):after{transform:translateX(-50%) scaleX(
 #language{gap:8px;font-size:14px;height:42px}
 #language svg:last-child{width:14px}
 #locales{overscroll-behavior:contain;background:white;position:absolute;right:-10px;top:48px;max-height:calc(100dvh - var(--nav) - 12px);overflow:auto;box-shadow:0 8px 30px #29294512;border:1px solid var(--hair);padding:6px 0;border-radius:8px}
-#locales button{display:flex;justify-content:space-between;align-items:center;width:135px;font-size:14px;min-height:42px;padding:8px 14px}
-#locales button[aria-pressed=true]{background:#eff4ff;color:var(--blue)}
-#locales button[aria-pressed=false] svg,.menu,.menu svg+svg,.is-open .menu svg:first-child{display:none}
+#locales :is(button,a){display:flex;justify-content:space-between;align-items:center;width:135px;font-size:14px;min-height:42px;padding:8px 14px}
+#locales :is([aria-pressed=true],[aria-current=true]){background:#eff4ff;color:var(--blue)}
+#locales :is([aria-pressed=false],a:not([aria-current])) svg,.menu,.menu svg+svg,.is-open .menu svg:first-child{display:none}
 #locales svg{width:16px;color:var(--main)}
 .github{width:32px;height:40px;justify-content:center}
 .github svg{fill:currentColor;width:21px;height:21px}
@@ -183,6 +183,9 @@ body:not([data-page="index"]) main>:is(.band,.journey){min-height:calc(100svh - 
 .principles{margin-top:28px;border-top:1px solid var(--hair);padding-top:24px}
 .band .principles h3{font-size:15px;font-weight:500;color:var(--text)}
 #features{display:flex;justify-content:space-between;gap:6px;margin-top:9px}
+#features dl{margin:0}
+#features dt{margin-top:1em;font-weight:600}
+#features dd{margin:4px 0;color:var(--text)}
 #features button{position:relative;display:flex;gap:7px;align-items:center;justify-content:center;min-height:44px;font-size:15px}
 #features svg{color:var(--main);width:17px}
 #features button:nth-child(2){--main:var(--violet)}

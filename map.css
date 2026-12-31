@@ -87,6 +87,13 @@
 .connections button.unverified{border-bottom-style:dashed}
 .connections small{margin-left:8px;color:#686980;font-size:12px}
 .clear-selection{position:absolute;right:0;top:18px}
+.map-text{margin-top:18px;border-top:1px solid var(--hair)}
+.map-text summary{font-size:16px;font-weight:500}
+.map-text h3{margin:0 0 12px;font-size:16px;font-weight:600}
+.map-text dl{margin:0 0 26px}
+.map-text dt{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:15px}
+.map-text small{color:var(--ink-state);background:var(--tint);padding:2px 6px;border-radius:4px}
+.map-text dd{margin:3px 0 14px;color:var(--text);font-size:14px;line-height:1.7}
 #map-nav{display:none}
 @media(min-width:841px) and (max-width:1350px){
   .graph-tools{column-gap:12px}
