@@ -48,8 +48,6 @@ lucide/dist/esm/icons/shield-check.js:
 lucide/dist/esm/icons/sprout.js:
 lucide/dist/esm/icons/target.js:
 lucide/dist/esm/icons/undo-2.js:
-lucide/dist/esm/icons/volume-2.js:
-lucide/dist/esm/icons/volume-x.js:
 lucide/dist/esm/icons/waypoints.js:
 lucide/dist/esm/icons/wrench.js:
 lucide/dist/esm/icons/x.js:

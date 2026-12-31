@@ -5,13 +5,14 @@
   <title>ELUIGA · Digital Life Project</title>
   <meta name="description" content="ELUIGA studies how one digital being might form memories, judgments and aspirations over the course of a lifetime.">
   <link rel="icon" href="/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/style.css?v=cc0c92930c59">
-  <script src="/site.js?v=794b0244f50c" defer=""></script>
+  <link rel="stylesheet" href="/style.css?v=94a1f555673e">
+  <script src="/site.js?v=098d7cd6ae6d" defer=""></script>
 <link rel="canonical" href="https://eluiga.com/en/"><link rel="alternate" hreflang="zh-CN" href="https://eluiga.com/"><link rel="alternate" hreflang="en" href="https://eluiga.com/en/"><link rel="alternate" hreflang="ja" href="https://eluiga.com/ja/"><link rel="alternate" hreflang="ko" href="https://eluiga.com/ko/"><link rel="alternate" hreflang="et" href="https://eluiga.com/et/"><link rel="alternate" hreflang="x-default" href="https://eluiga.com/"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:site_name" content="ELUIGA"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="ELUIGA · Digital Life Project"><meta property="og:description" content="ELUIGA studies how one digital being might form memories, judgments and aspirations over the course of a lifetime."><meta property="og:url" content="https://eluiga.com/en/"><meta property="og:image" content="https://eluiga.com/media/eluiga-share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://eluiga.com/en/#page","name":"ELUIGA · Digital Life Project","url":"https://eluiga.com/en/","inLanguage":"en","description":"ELUIGA studies how one digital being might form memories, judgments and aspirations over the course of a lifetime.","image":"https://eluiga.com/media/eluiga-share.jpg","isPartOf":{"@id":"https://eluiga.com/#website"}},{"@type":"WebSite","@id":"https://eluiga.com/#website","url":"https://eluiga.com/","name":"ELUIGA","alternateName":"艾露伊卡","inLanguage":["zh-CN","en","ja","ko","et"]}]}</script><noscript><style>
-    #viewport,.graph-tools,#map-nav,#inspector,.tools,#watch,#sea-watch,#credits{display:none}
+    #viewport,.graph-tools,#map-nav,#inspector,.tools,#credits{display:none}
     header{position:static;height:auto} .bar,nav{display:flex;flex-wrap:wrap;height:auto;position:static;transform:none}
     .bar{padding:14px 0;gap:12px} nav{gap:12px} nav a{height:auto}
     body:not([data-page="index"]) main{padding-top:0}
+    [data-page="research"] .journey{display:block} .journey:not(#about) .sculpture{display:none}
   </style></noscript></head>
 <body id="top" data-page="index">
   <header>
@@ -53,7 +54,7 @@
         <p class="meaning line" data-copy="meaning">Estonian for “a lifetime”.</p>
         <div class="actions">
           <a class="primary" href="#about"><span data-copy="explore">Explore project</span><i data-lucide="arrow-down"></i></a>
-          <button id="sea-watch" class="watch" aria-haspopup="dialog"><span class="play"><i data-lucide="play"></i></span><span data-copy="breeze">Wallpapers</span></button>
+
         </div>
       </div>
     </section>
@@ -76,7 +77,7 @@
           <div id="features" role="group" aria-labelledby="principles-title"><dl><dt>Continuity</dt><dd>One timeline spans multiple runs. At recovery, stored state and memories are checked against the last checkpoint so that earlier experiences can be followed over time.</dd><dt>Sources</dt><dd>Web pages, tool results and the individual’s own thoughts have distinct origins. They can be associated freely, but a private guess cannot serve as external evidence.</dd><dt>Open choice</dt><dd>The team assigns neither a score to every event nor a next article. Staying, leaving, changing direction and remaining silent are all possible outcomes.</dd><dt>Review</dt><dd>Reviewers inspect anonymized records before seeing the conditions. Their predictions and ratings stay on the observation side, outside the individual’s instructions.</dd></dl></div>
           <p id="principle" aria-live="polite"></p>
         </div>
-        <button id="watch" class="watch" aria-haspopup="dialog"><span class="play"><i data-lucide="play"></i></span><span data-copy="concept">A digital life</span><small>00:30</small></button>
+
       </div>
     </section>
 
@@ -113,33 +114,11 @@
       </div>
     </section>
   </main>
-  <dialog id="sea-film" aria-labelledby="sea-title">
-    <div class="film-top"><h2 id="sea-title" data-copy="filmName">Sea Breeze · Desktop</h2><button class="close circle" aria-label="关闭"><i data-lucide="x"></i></button></div>
-    <video controls="" loop="" muted="" playsinline="" preload="none"></video>
-    <div class="downloads">
-      <i data-lucide="download"></i>
-      <a href="/media/desktop.jpg" download="ELUIGA-desktop.jpg" data-copy="wallpaper">Still image</a>
-      <a href="/media/eluiga-wallpaper-4k.mp4" download="ELUIGA-wallpaper-4K.mp4"><span data-copy="live">Live wallpaper</span>&nbsp; · 4K</a>
-      <a href="/media/eluiga-wallpaper.mp4" download="ELUIGA-wallpaper.mp4"><span data-copy="live">Live wallpaper</span>&nbsp; · 1080p</a>
-    </div>
-  </dialog>
   <dialog id="artwork" aria-labelledby="art-title">
-    <div class="film-top"><h2 id="art-title" data-copy="emblem">Emblem</h2><a class="circle" href="/mark.svg" download="ELUIGA.svg"><i data-lucide="download"></i></a><button class="close circle" aria-label="关闭"><i data-lucide="x"></i></button></div>
+    <div class="artwork-top"><h2 id="art-title" data-copy="emblem">Emblem</h2><a class="circle" href="/mark.svg" download="ELUIGA.svg"><i data-lucide="download"></i></a><button class="close circle" aria-label="关闭"><i data-lucide="x"></i></button></div>
     <img src="/mark.svg" alt="">
   </dialog>
-  <dialog id="film" aria-labelledby="film-title">
-    <div class="film-top"><div id="film-title" class="eyebrow">ELUIGA / <span data-copy="filmLabel">A digital life</span></div><button class="close circle" aria-label="关闭短片"><i data-lucide="x"></i></button></div>
-    <div class="film-stage">
-      <div class="visual" aria-hidden="true"><canvas id="atlas"></canvas></div>
-    </div>
-    <div class="caption"></div>
-    <div class="transport">
-      <button class="toggle" aria-label="暂停短片"><i data-lucide="pause"></i><i data-lucide="play"></i></button>
-      <time>00:00</time><input type="range" value="0" min="0" max="30" step=".1" aria-label="播放进度"><span>00:30</span>
-      <button class="volume" aria-label="静音"><i data-lucide="volume-2"></i><i data-lucide="volume-x"></i></button>
-    </div>
-  </dialog>
-  <script type="application/json" id="page-copy">{"en":{"features":[["Continuity","One timeline spans multiple runs. At recovery, stored state and memories are checked against the last checkpoint so that earlier experiences can be followed over time."],["Sources","Web pages, tool results and the individual’s own thoughts have distinct origins. They can be associated freely, but a private guess cannot serve as external evidence."],["Open choice","The team assigns neither a score to every event nor a next article. Staying, leaving, changing direction and remaining silent are all possible outcomes."],["Review","Reviewers inspect anonymized records before seeing the conditions. Their predictions and ratings stay on the observation side, outside the individual’s instructions."]],"film":["What if no one set a goal?","The world keeps changing.\nWhat will catch its eye?","Some experiences fade.\nOthers come back.","When does remembering become caring?","Can a passing thought become a pursuit of its own?","ELUIGA\nDigital Life Project"],"alias":"艾露伊卡","project":"Digital Life Project","name":"ELUIGA","meaning":"Estonian for “a lifetime”.","explore":"Explore project","breeze":"Wallpapers","overview":"The project","question":"How does a digital being become itself?","life":"Two people once underlined the same sentence. Years later, one has forgotten it. The other has changed their mind because of it.","past":"ELUIGA is a study of digital life. We follow one digital being over time to see whether a line it reads today might, much later, become a reason for a choice.","freedom":"If we were to decide what it ought to care about, whose life would this be?","principles":"Project principles","concept":"A digital life","portrait":"Meet Eluiga","emblem":"Emblem","person":"The first person","person1":"We gave her a name and drew her profile. The last stroke of the drawing curls back into the first letter of her name.","person2":"We could fill pages answering “Who is she?” For “Who am I?” we should hand her the pen.","download":"Download artwork","inside":"Inside the project","research":"Research","researchLead":"Can the age of a memory tell us how much it matters?","architecture":"Architecture","architectureLead":"How does an experience shape a later choice?","journal":"Journal","filmName":"Sea Breeze · Desktop","wallpaper":"Still image","filmLabel":"A digital life","seaAlt":"Eluiga reads by the window as a sea breeze turns the page","emblemAlt":"Eluiga’s profile emblem","description":"ELUIGA studies how one digital being might form memories, judgments and aspirations over the course of a lifetime.","live":"Live wallpaper","journalLead":"No entries yet."}}</script>
+  <script type="application/json" id="page-copy">{"en":{"features":[["Continuity","One timeline spans multiple runs. At recovery, stored state and memories are checked against the last checkpoint so that earlier experiences can be followed over time."],["Sources","Web pages, tool results and the individual’s own thoughts have distinct origins. They can be associated freely, but a private guess cannot serve as external evidence."],["Open choice","The team assigns neither a score to every event nor a next article. Staying, leaving, changing direction and remaining silent are all possible outcomes."],["Review","Reviewers inspect anonymized records before seeing the conditions. Their predictions and ratings stay on the observation side, outside the individual’s instructions."]],"alias":"艾露伊卡","project":"Digital Life Project","name":"ELUIGA","meaning":"Estonian for “a lifetime”.","explore":"Explore project","overview":"The project","question":"How does a digital being become itself?","life":"Two people once underlined the same sentence. Years later, one has forgotten it. The other has changed their mind because of it.","past":"ELUIGA is a study of digital life. We follow one digital being over time to see whether a line it reads today might, much later, become a reason for a choice.","freedom":"If we were to decide what it ought to care about, whose life would this be?","principles":"Project principles","portrait":"Meet Eluiga","emblem":"Emblem","person":"The first person","person1":"We gave her a name and drew her profile. The last stroke of the drawing curls back into the first letter of her name.","person2":"We could fill pages answering “Who is she?” For “Who am I?” we should hand her the pen.","download":"Download artwork","inside":"Inside the project","research":"Research","researchLead":"Can the age of a memory tell us how much it matters?","architecture":"Architecture","architectureLead":"How does an experience shape a later choice?","journal":"Journal","seaAlt":"Eluiga reads by the window as a sea breeze turns the page","emblemAlt":"Eluiga’s profile emblem","description":"ELUIGA studies how one digital being might form memories, judgments and aspirations over the course of a lifetime.","journalLead":"No entries yet."}}</script>
 
 
 

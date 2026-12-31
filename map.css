@@ -102,6 +102,7 @@
   .map-controls{gap:1px}
   .path-key{gap:9px}
 }
+.continuation .vertex,.continuation .track h2:after,.continuation #wires{animation:none}
 @keyframes relay{to{stroke-dashoffset:-100}}
 @keyframes join{from{opacity:0;transform:scale(.93) translateY(13px)}}
 @keyframes ping{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--signal) 38%,transparent)}to{box-shadow:0 0 0 9px transparent}}
