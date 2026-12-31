@@ -78,7 +78,9 @@
   transition:opacity .26s,color .25s;
 }
 .vertex span{flex:1;min-width:0;text-wrap:balance}
-.vertex svg{width:18px;stroke-width:1.9}
+.node-lead{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;flex:none;min-width:26px;font-weight:600}
+.node-code{font-style:normal;font-size:10px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.02em;opacity:.76}
+.vertex svg{width:16px;height:16px;stroke-width:1.9}
 .vertex .signal{width:15px;height:15px;font-size:11px;box-shadow:0 0 0 1px #ffffffb3,inset 0 1px #ffffff45}
 #legend [aria-pressed=true] .signal{background:white;color:var(--fill)}
 #legend [aria-pressed=true][data-state="0"] .signal:before{border-color:var(--fill)}
@@ -246,6 +248,8 @@
   .grouped #map-nav:lang(zh) b{font-size:10px}
   #architecture.grouped #network .vertex{gap:6px;padding:0 8px;font-size:13px}
   #architecture.grouped #network:is(:lang(en),:lang(et)) .vertex{height:68px}
+  .node-lead{min-width:22px}
+  .node-code{font-size:9px}
   .grouped .vertex small{font-size:11px}
   .map-views button{padding:4px 6px}
   .map-views svg{display:none}
