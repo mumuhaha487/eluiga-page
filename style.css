@@ -191,8 +191,10 @@ summary:hover{color:var(--main)}
 details[open] summary svg{transform:rotate(45deg)}
 .band details p{margin:0 0 24px 42px}
 .journal-window{
-  max-height:clamp(280px,56svh,480px);padding-inline:clamp(12px,2.2vw,28px);
-  overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;scroll-padding-block:12px;
+  height:max(220px,calc(100svh - var(--nav) - 104px));
+  max-height:max(220px,calc(100svh - var(--nav) - 88px));
+  padding-inline:clamp(12px,2.2vw,28px);
+  overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:auto;scroll-padding-block:12px;
   scrollbar-width:thin;scrollbar-color:#969db9 transparent;scrollbar-gutter:stable;
   border:1px solid var(--hair);border-radius:8px;
   background:linear-gradient(white,white) bottom/100% 20px local no-repeat,
@@ -202,7 +204,7 @@ details[open] summary svg{transform:rotate(45deg)}
 #entries{border-top-color:#8875c9}
 .journal-row{display:grid;grid-template-columns:22% minmax(0,1fr);gap:4%;padding:36px 0;scroll-margin-top:16px}
 .journal-row+.journal-row{border-top:1px solid var(--hair)}
-.journal-meta{display:flex;flex-direction:column;gap:6px;align-items:start;font-size:14px;color:var(--main);font-variant-numeric:tabular-nums}
+.journal-meta{position:sticky;top:24px;align-self:start;display:flex;flex-direction:column;gap:6px;align-items:start;font-size:14px;color:var(--main);font-variant-numeric:tabular-nums}
 .journal-meta span{display:flex;align-items:center;gap:12px;font-weight:600}
 .journal-meta span:before{content:"";width:25px;height:1px;background:currentColor}
 .journal-meta time{font-size:14px;color:#666b80}
@@ -219,8 +221,8 @@ details[open] summary svg{transform:rotate(45deg)}
 #journal a{display:inline-flex;align-items:center;gap:6px;font-size:15px;color:var(--blue)}
 #journal a:hover{color:var(--rose)}
 .journal-bar{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;padding:26px 0 14px}
-#updates{--main:var(--blue);scroll-margin-top:16px}
-#update-list{max-height:clamp(176px,34svh,232px);border-top-color:#6e94d5}
+#updates{--main:var(--blue);scroll-margin-top:calc(var(--nav) + 12px)}
+#update-list{border-top-color:#6e94d5}
 #updates h2{font-size:23px;margin:0}
 .change{padding:24px 0}
 #updates p{font-size:16px}
@@ -232,7 +234,7 @@ details[open] summary svg{transform:rotate(45deg)}
 .change dl>div:nth-child(3) dt:before{background:#d82343}
 @media(max-width:760px){
   .journal-row{grid-template-columns:1fr;gap:15px;padding:24px 0}
-  .journal-meta{flex-direction:row;justify-content:space-between;align-items:center}
+  .journal-meta{position:static;flex-direction:row;justify-content:space-between;align-items:center}
   #entries h2{font-size:24px;margin-top:6px}
   #entries p,#updates p{font-size:15px;line-height:1.9}
   .journal-bar{padding:20px 0 14px}
