@@ -44,7 +44,10 @@
 .path-key{color:var(--text);font-size:12px;gap:4px 15px;flex-wrap:wrap}
 .path-key span{gap:6px}
 .path-key span:before{content:"";width:20px;border-top:2px solid #8589a6}
-.path-key span+span:before{border-top-style:dashed}
+.path-key [data-copy=dashed]:before{border-top-style:dashed}
+.path-key [data-copy=evidencePath]:before{border-color:#667078}
+.path-key span:not([data-copy=evidencePath]){position:relative}
+.path-key span:not([data-copy=evidencePath]):after{content:"";position:absolute;left:14px;top:50%;translate:0 -50%;border:4px solid transparent;border-left-color:#8589a6}
 .map-controls{gap:3px;margin-left:auto;color:#363953}
 .map-controls button,.clear-selection{width:36px;height:36px;display:grid;place-items:center;border-radius:50%}
 .map-controls button:disabled{opacity:.35;cursor:default}
@@ -115,7 +118,7 @@
 .vertex[aria-pressed=true] .signal{animation:ping 1.8s ease-out infinite}
 .vertex.quiet{opacity:.35;color:#46516a}
 .vertex.quiet:before{background:#ffffff64;border-color:#a4adc44d;box-shadow:inset 0 1.5px #ffffffd4}
-.opening .vertex{animation:glass-arrive .34s var(--ease) var(--arrival) backwards}
+.opening .vertex{animation:glass-enter .34s var(--ease) var(--arrival) backwards}
 .focus-flow .vertex.related{animation:glass-near .29s var(--ease) var(--lift-delay) backwards;--lift-delay:495ms}
 .focus-flow .vertex.upstream{--lift-delay:90ms}
 @container (max-width:879px){
@@ -130,10 +133,11 @@
 .vertex.compact-card[data-node=brain]{font-size:14px}
 #wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
 #wires g{transition:opacity .28s}
-#wires .clearance{stroke:#fafdff;stroke-width:5;stroke-opacity:.52;fill:none;stroke-linejoin:round}
+#wires .clearance{stroke:#fafdff;stroke-width:3.5;stroke-opacity:.52;fill:none;stroke-linejoin:round}
 #wires .trace,#wires .spark{fill:none;stroke:currentColor;stroke-linejoin:round;stroke-width:1.45}
 #wires .trace{stroke-opacity:.61}
 #wires .pending .trace{stroke-dasharray:4 4}
+#wires [data-kind=evidencePath]{color:#667078!important}
 #wires .spark{stroke-dasharray:4 96;stroke-linecap:round;stroke-width:2.3;animation:relay var(--pulse-cycle,var(--cycle)) linear var(--phase) infinite var(--pulse-direction,normal)}
 #wires .reverse{--pulse-direction:reverse}
 #wires .pending .spark{display:none}
@@ -148,13 +152,22 @@
 #wire-labels{position:absolute;inset:0;z-index:3;overflow:clip;pointer-events:none;user-select:none}
 .wire-label{
   position:absolute;display:flex;align-items:center;gap:4px;padding:2px 7px;
-  max-width:185px;border-radius:20px;line-height:1.25;font-size:calc(11px / var(--label-scale,1));font-weight:600;
+  width:max-content;max-width:min(185px,calc(100% - 8px));border-radius:8px;line-height:1.25;font-size:calc(11px / var(--label-scale,1));font-weight:600;overflow-wrap:anywhere;
   color:#252c44;background:linear-gradient(#fffffff7,#f7faffde);backdrop-filter:blur(10px) saturate(150%);
   border:1px solid color-mix(in srgb,var(--wire-tone) 37%,white);
   box-shadow:inset 0 1px #fff,0 2px 6px color-mix(in srgb,var(--wire-tone) 18%,transparent);
 }
 .wire-label b{font:700 1.12em/1 Arial,sans-serif;color:var(--wire-tone);flex:none}
-.focus-flow .wire-label{animation:glass-arrive .22s var(--ease) var(--label-delay) backwards}
+.wire-label span{min-width:0}
+.wire-label .wire-owner{display:none}
+.wire-dock{
+  position:absolute;inset-inline:4px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));
+  gap:6px;padding:8px;border-top:1px solid var(--hair);background:#f2f6fc
+}
+.wire-dock .wire-label{position:static;display:grid;gap:3px;width:auto;max-width:none}
+.wire-dock .wire-label b{display:none}
+.wire-dock .wire-label .wire-owner{display:block;font-size:inherit}
+.focus-flow .wire-label{animation:label-arrive .22s var(--ease) var(--label-delay) backwards}
 .still #wires .spark{animation:relay var(--pulse-cycle,var(--cycle)) linear var(--phase) infinite var(--pulse-direction,normal) paused!important}
 #inspector{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) minmax(0,1.4fr);gap:4%;position:relative;min-height:153px;padding:24px 38px 12px 0}
 #inspector h3{font-weight:500;font-size:19px;line-height:1.4;display:flex;align-items:center;gap:10px}
@@ -201,7 +214,9 @@
 }
 @keyframes relay{to{stroke-dashoffset:-100}}
 @keyframes glass-arrive{from{opacity:0;transform:translateY(7px) scale(.97)}}
-@keyframes glass-near{from{opacity:.36;transform:translateY(4px) scale(.99)}}
+@keyframes label-arrive{from{opacity:.35}}
+@keyframes glass-enter{from{opacity:0}}
+@keyframes glass-near{from{opacity:.36}}
 @keyframes wire-draw{from{stroke-dashoffset:var(--offset)}to{stroke-dashoffset:0}}
 @keyframes ping{from{box-shadow:0 0 0 0 color-mix(in srgb,var(--signal) 38%,transparent)}to{box-shadow:0 0 0 9px transparent}}
 @media(max-width:1250px){
@@ -217,6 +232,7 @@
   .graph-tools{margin:9px 0}
   .path-key{font-size:11px;gap:6px 10px}
   .path-key span:before{width:14px}
+  .path-key span:not([data-copy=evidencePath]):after{left:9px}
   .map-controls{gap:0}
   .map-controls button{width:32px}
   #zoom{min-width:39px}
