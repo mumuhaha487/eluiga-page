@@ -14,7 +14,6 @@ lucide/dist/esm/icons/bookmark.js:
 lucide/dist/esm/icons/brain.js:
 lucide/dist/esm/icons/check.js:
 lucide/dist/esm/icons/chevron-down.js:
-lucide/dist/esm/icons/circle-help.js:
 lucide/dist/esm/icons/compass.js:
 lucide/dist/esm/icons/database.js:
 lucide/dist/esm/icons/download.js:
