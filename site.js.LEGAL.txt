@@ -14,10 +14,12 @@ lucide/dist/esm/icons/bookmark.js:
 lucide/dist/esm/icons/brain.js:
 lucide/dist/esm/icons/check.js:
 lucide/dist/esm/icons/chevron-down.js:
+lucide/dist/esm/icons/circle-help.js:
 lucide/dist/esm/icons/compass.js:
 lucide/dist/esm/icons/database.js:
 lucide/dist/esm/icons/download.js:
 lucide/dist/esm/icons/expand.js:
+lucide/dist/esm/icons/eye.js:
 lucide/dist/esm/icons/file-text.js:
 lucide/dist/esm/icons/fingerprint.js:
 lucide/dist/esm/icons/git-branch.js:
@@ -27,6 +29,7 @@ lucide/dist/esm/icons/heart.js:
 lucide/dist/esm/icons/history.js:
 lucide/dist/esm/icons/hourglass.js:
 lucide/dist/esm/icons/image.js:
+lucide/dist/esm/icons/layout-grid.js:
 lucide/dist/esm/icons/library.js:
 lucide/dist/esm/icons/list-checks.js:
 lucide/dist/esm/icons/maximize.js:
